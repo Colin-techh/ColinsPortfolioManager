@@ -1,0 +1,4593 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T05:13:39+00:00",
+    "date_range": {
+      "start": "2025-03-07",
+      "end": "2026-03-07"
+    },
+    "source": "yfinance",
+    "definition": {
+      "green_line_value": "Highest monthly high in lookback period after min-volume filter",
+      "watchlist_threshold_percent": 5.0,
+      "min_daily_volume": 1000
+    }
+  },
+  "summary": {
+    "row_count": 503,
+    "watchlist_count": 68,
+    "skipped_count": 0
+  },
+  "watchlist_within_5pct": [
+    {
+      "ticker": "HOLX",
+      "latest_close": 75.73999786376953,
+      "green_line_value": 75.75,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 0.013205883961680574,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DUK",
+      "latest_close": 132.5,
+      "green_line_value": 132.66000366210938,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.12075748083726415,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "VZ",
+      "latest_close": 51.119998931884766,
+      "green_line_value": 51.40999984741211,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.5672944475483219,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PNW",
+      "latest_close": 102.44000244140625,
+      "green_line_value": 103.20999908447266,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.7516562131154085,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "WM",
+      "latest_close": 246.0500030517578,
+      "green_line_value": 248.1300048828125,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 0.8453573685252704,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CNP",
+      "latest_close": 43.61000061035156,
+      "green_line_value": 44.040000915527344,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.9860130684651114,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EXC",
+      "latest_close": 49.36000061035156,
+      "green_line_value": 49.880001068115234,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 1.0534855172887085,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "KR",
+      "latest_close": 74.11000061035156,
+      "green_line_value": 74.9000015258789,
+      "green_line_date": "2025-08-11",
+      "glv_percent_diff": 1.0659842248294324,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "FE",
+      "latest_close": 50.84000015258789,
+      "green_line_value": 51.38999938964844,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.081823830467771,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CVX",
+      "latest_close": 189.94000244140625,
+      "green_line_value": 192.41000366210938,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 1.300411281959989,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PPL",
+      "latest_close": 38.54999923706055,
+      "green_line_value": 39.09000015258789,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.4007806127482534,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CBOE",
+      "latest_close": 301.2699890136719,
+      "green_line_value": 305.67999267578125,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.463804501917795,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "LNT",
+      "latest_close": 71.55000305175781,
+      "green_line_value": 72.6500015258789,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 1.5373842448691124,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "FANG",
+      "latest_close": 180.5399932861328,
+      "green_line_value": 183.36000061035156,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.5619848394197062,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "REG",
+      "latest_close": 78.66000366210938,
+      "green_line_value": 79.9000015258789,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.5764019908974907,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ATO",
+      "latest_close": 185.0399932861328,
+      "green_line_value": 187.97999572753906,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.5888470320359542,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CMS",
+      "latest_close": 77.16000366210938,
+      "green_line_value": 78.47000122070312,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.6977676210726318,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "GD",
+      "latest_close": 363.489990234375,
+      "green_line_value": 369.70001220703125,
+      "green_line_date": "2026-01-16",
+      "glv_percent_diff": 1.7084437369656549,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EQT",
+      "latest_close": 61.959999084472656,
+      "green_line_value": 63.060001373291016,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 1.7753426485992687,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "AEE",
+      "latest_close": 111.5199966430664,
+      "green_line_value": 113.63999938964844,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.9010068242445912,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "KMI",
+      "latest_close": 33.58000183105469,
+      "green_line_value": 34.2400016784668,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 1.9654550667765107,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EOG",
+      "latest_close": 131.41000366210938,
+      "green_line_value": 134.0,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 1.9709278332798812,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "AEP",
+      "latest_close": 131.8699951171875,
+      "green_line_value": 134.60000610351562,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 2.070229079709964,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "XEL",
+      "latest_close": 82.5199966430664,
+      "green_line_value": 84.2300033569336,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 2.0722331355194834,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ALL",
+      "latest_close": 212.32000732421875,
+      "green_line_value": 216.75,
+      "green_line_date": "2026-02-05",
+      "glv_percent_diff": 2.0864697263393195,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "WEC",
+      "latest_close": 115.7699966430664,
+      "green_line_value": 118.19000244140625,
+      "green_line_date": "2025-10-22",
+      "glv_percent_diff": 2.090356628238514,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TJX",
+      "latest_close": 159.3300018310547,
+      "green_line_value": 162.67999267578125,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 2.102548676475081,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PSX",
+      "latest_close": 165.9600067138672,
+      "green_line_value": 169.6199951171875,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 2.2053436100605395,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TRV",
+      "latest_close": 306.30999755859375,
+      "green_line_value": 313.1199951171875,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 2.2232371169312133,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EVRG",
+      "latest_close": 83.36000061035156,
+      "green_line_value": 85.2300033569336,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 2.2432854281311223,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "RTX",
+      "latest_close": 209.75999450683594,
+      "green_line_value": 214.5,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 2.2597280784204012,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "APA",
+      "latest_close": 32.68000030517578,
+      "green_line_value": 33.41999816894531,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 2.264375326986555,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "NOC",
+      "latest_close": 756.1300048828125,
+      "green_line_value": 774.0,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 2.363349556529905,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ROST",
+      "latest_close": 211.75,
+      "green_line_value": 216.8000030517578,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 2.3848892806412336,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "NI",
+      "latest_close": 46.459999084472656,
+      "green_line_value": 47.66999816894531,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 2.6043889546202093,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ED",
+      "latest_close": 112.27999877929688,
+      "green_line_value": 115.25,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 2.645173898283617,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ES",
+      "latest_close": 74.44000244140625,
+      "green_line_value": 76.41000366210938,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 2.6464282053910013,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "KIM",
+      "latest_close": 23.280000686645508,
+      "green_line_value": 23.90999984741211,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 2.706181882236792,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DTE",
+      "latest_close": 150.1300048828125,
+      "green_line_value": 154.6300048828125,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 2.9974021538949396,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "LMT",
+      "latest_close": 671.77001953125,
+      "green_line_value": 692.0,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.0114443753929576,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ETR",
+      "latest_close": 104.69999694824219,
+      "green_line_value": 107.93000030517578,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.0850080717101895,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "FRT",
+      "latest_close": 107.55000305175781,
+      "green_line_value": 110.88999938964844,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 3.1055288174034463,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "MPC",
+      "latest_close": 221.27999877929688,
+      "green_line_value": 228.5500030517578,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 3.285432173068651,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PFE",
+      "latest_close": 27.049999237060547,
+      "green_line_value": 27.940000534057617,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 3.2902082147850904,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "LHX",
+      "latest_close": 366.6099853515625,
+      "green_line_value": 379.2300109863281,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.442357311316435,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "SO",
+      "latest_close": 97.4800033569336,
+      "green_line_value": 100.83999633789062,
+      "green_line_date": "2025-10-16",
+      "glv_percent_diff": 3.446853575347195,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EA",
+      "latest_close": 198.0,
+      "green_line_value": 204.88999938964844,
+      "green_line_date": "2025-12-31",
+      "glv_percent_diff": 3.4797976715396146,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "VTR",
+      "latest_close": 84.87000274658203,
+      "green_line_value": 87.87000274658203,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 3.534817842480651,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "WMB",
+      "latest_close": 74.23999786376953,
+      "green_line_value": 76.87000274658203,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.5425713341729366,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "VLO",
+      "latest_close": 224.6300048828125,
+      "green_line_value": 232.99000549316406,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 3.721675835208614,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DVN",
+      "latest_close": 44.47999954223633,
+      "green_line_value": 46.150001525878906,
+      "green_line_date": "2026-02-19",
+      "glv_percent_diff": 3.7545009011450525,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "HIG",
+      "latest_close": 139.25,
+      "green_line_value": 144.5,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 3.7701974865350087,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "HCA",
+      "latest_close": 532.8099975585938,
+      "green_line_value": 552.9000244140625,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 3.7705799342211903,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CME",
+      "latest_close": 317.1000061035156,
+      "green_line_value": 329.1600036621094,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 3.80321580777795,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "OXY",
+      "latest_close": 54.189998626708984,
+      "green_line_value": 56.34000015258789,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.967524599307188,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "T",
+      "latest_close": 28.639999389648438,
+      "green_line_value": 29.790000915527344,
+      "green_line_date": "2025-09-05",
+      "glv_percent_diff": 4.01536854185325,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CF",
+      "latest_close": 115.77999877929688,
+      "green_line_value": 120.48999786376953,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 4.068059366152689,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "MCD",
+      "latest_close": 328.05999755859375,
+      "green_line_value": 341.75,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 4.173017906263053,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TPL",
+      "latest_close": 525.030029296875,
+      "green_line_value": 547.2000122070312,
+      "green_line_date": "2026-02-23",
+      "glv_percent_diff": 4.222612359877109,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TGT",
+      "latest_close": 120.79000091552734,
+      "green_line_value": 126.0,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 4.313270175497548,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ADM",
+      "latest_close": 67.44000244140625,
+      "green_line_value": 70.4800033569336,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 4.507711751891737,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "O",
+      "latest_close": 65.0,
+      "green_line_value": 67.94000244140625,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 4.523080679086538,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "COP",
+      "latest_close": 117.06999969482422,
+      "green_line_value": 122.5,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 4.638250892056547,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PSA",
+      "latest_close": 308.1300048828125,
+      "green_line_value": 322.489990234375,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 4.6603657949584845,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "JNJ",
+      "latest_close": 240.39999389648438,
+      "green_line_value": 251.7100067138672,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 4.704664352967028,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "L",
+      "latest_close": 109.66000366210938,
+      "green_line_value": 114.9000015258789,
+      "green_line_date": "2026-02-09",
+      "glv_percent_diff": 4.778403874502239,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "SNA",
+      "latest_close": 372.1400146484375,
+      "green_line_value": 390.1300048828125,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 4.83419936750694,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DLR",
+      "latest_close": 176.19000244140625,
+      "green_line_value": 184.7899932861328,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 4.881089009341818,
+      "is_within_5pct": true
+    }
+  ],
+  "rows": [
+    {
+      "ticker": "HOLX",
+      "latest_close": 75.73999786376953,
+      "green_line_value": 75.75,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 0.013205883961680574,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DUK",
+      "latest_close": 132.5,
+      "green_line_value": 132.66000366210938,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.12075748083726415,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "VZ",
+      "latest_close": 51.119998931884766,
+      "green_line_value": 51.40999984741211,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.5672944475483219,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PNW",
+      "latest_close": 102.44000244140625,
+      "green_line_value": 103.20999908447266,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.7516562131154085,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "WM",
+      "latest_close": 246.0500030517578,
+      "green_line_value": 248.1300048828125,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 0.8453573685252704,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CNP",
+      "latest_close": 43.61000061035156,
+      "green_line_value": 44.040000915527344,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 0.9860130684651114,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EXC",
+      "latest_close": 49.36000061035156,
+      "green_line_value": 49.880001068115234,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 1.0534855172887085,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "KR",
+      "latest_close": 74.11000061035156,
+      "green_line_value": 74.9000015258789,
+      "green_line_date": "2025-08-11",
+      "glv_percent_diff": 1.0659842248294324,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "FE",
+      "latest_close": 50.84000015258789,
+      "green_line_value": 51.38999938964844,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.081823830467771,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CVX",
+      "latest_close": 189.94000244140625,
+      "green_line_value": 192.41000366210938,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 1.300411281959989,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PPL",
+      "latest_close": 38.54999923706055,
+      "green_line_value": 39.09000015258789,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.4007806127482534,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CBOE",
+      "latest_close": 301.2699890136719,
+      "green_line_value": 305.67999267578125,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.463804501917795,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "LNT",
+      "latest_close": 71.55000305175781,
+      "green_line_value": 72.6500015258789,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 1.5373842448691124,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "FANG",
+      "latest_close": 180.5399932861328,
+      "green_line_value": 183.36000061035156,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.5619848394197062,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "REG",
+      "latest_close": 78.66000366210938,
+      "green_line_value": 79.9000015258789,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.5764019908974907,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ATO",
+      "latest_close": 185.0399932861328,
+      "green_line_value": 187.97999572753906,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.5888470320359542,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CMS",
+      "latest_close": 77.16000366210938,
+      "green_line_value": 78.47000122070312,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.6977676210726318,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "GD",
+      "latest_close": 363.489990234375,
+      "green_line_value": 369.70001220703125,
+      "green_line_date": "2026-01-16",
+      "glv_percent_diff": 1.7084437369656549,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EQT",
+      "latest_close": 61.959999084472656,
+      "green_line_value": 63.060001373291016,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 1.7753426485992687,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "AEE",
+      "latest_close": 111.5199966430664,
+      "green_line_value": 113.63999938964844,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 1.9010068242445912,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "KMI",
+      "latest_close": 33.58000183105469,
+      "green_line_value": 34.2400016784668,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 1.9654550667765107,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EOG",
+      "latest_close": 131.41000366210938,
+      "green_line_value": 134.0,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 1.9709278332798812,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "AEP",
+      "latest_close": 131.8699951171875,
+      "green_line_value": 134.60000610351562,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 2.070229079709964,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "XEL",
+      "latest_close": 82.5199966430664,
+      "green_line_value": 84.2300033569336,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 2.0722331355194834,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ALL",
+      "latest_close": 212.32000732421875,
+      "green_line_value": 216.75,
+      "green_line_date": "2026-02-05",
+      "glv_percent_diff": 2.0864697263393195,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "WEC",
+      "latest_close": 115.7699966430664,
+      "green_line_value": 118.19000244140625,
+      "green_line_date": "2025-10-22",
+      "glv_percent_diff": 2.090356628238514,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TJX",
+      "latest_close": 159.3300018310547,
+      "green_line_value": 162.67999267578125,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 2.102548676475081,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PSX",
+      "latest_close": 165.9600067138672,
+      "green_line_value": 169.6199951171875,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 2.2053436100605395,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TRV",
+      "latest_close": 306.30999755859375,
+      "green_line_value": 313.1199951171875,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 2.2232371169312133,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EVRG",
+      "latest_close": 83.36000061035156,
+      "green_line_value": 85.2300033569336,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 2.2432854281311223,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "RTX",
+      "latest_close": 209.75999450683594,
+      "green_line_value": 214.5,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 2.2597280784204012,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "APA",
+      "latest_close": 32.68000030517578,
+      "green_line_value": 33.41999816894531,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 2.264375326986555,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "NOC",
+      "latest_close": 756.1300048828125,
+      "green_line_value": 774.0,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 2.363349556529905,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ROST",
+      "latest_close": 211.75,
+      "green_line_value": 216.8000030517578,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 2.3848892806412336,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "NI",
+      "latest_close": 46.459999084472656,
+      "green_line_value": 47.66999816894531,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 2.6043889546202093,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ED",
+      "latest_close": 112.27999877929688,
+      "green_line_value": 115.25,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 2.645173898283617,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ES",
+      "latest_close": 74.44000244140625,
+      "green_line_value": 76.41000366210938,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 2.6464282053910013,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "KIM",
+      "latest_close": 23.280000686645508,
+      "green_line_value": 23.90999984741211,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 2.706181882236792,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DTE",
+      "latest_close": 150.1300048828125,
+      "green_line_value": 154.6300048828125,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 2.9974021538949396,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "LMT",
+      "latest_close": 671.77001953125,
+      "green_line_value": 692.0,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.0114443753929576,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ETR",
+      "latest_close": 104.69999694824219,
+      "green_line_value": 107.93000030517578,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.0850080717101895,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "FRT",
+      "latest_close": 107.55000305175781,
+      "green_line_value": 110.88999938964844,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 3.1055288174034463,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "MPC",
+      "latest_close": 221.27999877929688,
+      "green_line_value": 228.5500030517578,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 3.285432173068651,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PFE",
+      "latest_close": 27.049999237060547,
+      "green_line_value": 27.940000534057617,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 3.2902082147850904,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "LHX",
+      "latest_close": 366.6099853515625,
+      "green_line_value": 379.2300109863281,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.442357311316435,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "SO",
+      "latest_close": 97.4800033569336,
+      "green_line_value": 100.83999633789062,
+      "green_line_date": "2025-10-16",
+      "glv_percent_diff": 3.446853575347195,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "EA",
+      "latest_close": 198.0,
+      "green_line_value": 204.88999938964844,
+      "green_line_date": "2025-12-31",
+      "glv_percent_diff": 3.4797976715396146,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "VTR",
+      "latest_close": 84.87000274658203,
+      "green_line_value": 87.87000274658203,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 3.534817842480651,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "WMB",
+      "latest_close": 74.23999786376953,
+      "green_line_value": 76.87000274658203,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.5425713341729366,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "VLO",
+      "latest_close": 224.6300048828125,
+      "green_line_value": 232.99000549316406,
+      "green_line_date": "2026-03-05",
+      "glv_percent_diff": 3.721675835208614,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DVN",
+      "latest_close": 44.47999954223633,
+      "green_line_value": 46.150001525878906,
+      "green_line_date": "2026-02-19",
+      "glv_percent_diff": 3.7545009011450525,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "HIG",
+      "latest_close": 139.25,
+      "green_line_value": 144.5,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 3.7701974865350087,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "HCA",
+      "latest_close": 532.8099975585938,
+      "green_line_value": 552.9000244140625,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 3.7705799342211903,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CME",
+      "latest_close": 317.1000061035156,
+      "green_line_value": 329.1600036621094,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 3.80321580777795,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "OXY",
+      "latest_close": 54.189998626708984,
+      "green_line_value": 56.34000015258789,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 3.967524599307188,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "T",
+      "latest_close": 28.639999389648438,
+      "green_line_value": 29.790000915527344,
+      "green_line_date": "2025-09-05",
+      "glv_percent_diff": 4.01536854185325,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "CF",
+      "latest_close": 115.77999877929688,
+      "green_line_value": 120.48999786376953,
+      "green_line_date": "2026-03-06",
+      "glv_percent_diff": 4.068059366152689,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "MCD",
+      "latest_close": 328.05999755859375,
+      "green_line_value": 341.75,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 4.173017906263053,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TPL",
+      "latest_close": 525.030029296875,
+      "green_line_value": 547.2000122070312,
+      "green_line_date": "2026-02-23",
+      "glv_percent_diff": 4.222612359877109,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "TGT",
+      "latest_close": 120.79000091552734,
+      "green_line_value": 126.0,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 4.313270175497548,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "ADM",
+      "latest_close": 67.44000244140625,
+      "green_line_value": 70.4800033569336,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 4.507711751891737,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "O",
+      "latest_close": 65.0,
+      "green_line_value": 67.94000244140625,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 4.523080679086538,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "COP",
+      "latest_close": 117.06999969482422,
+      "green_line_value": 122.5,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 4.638250892056547,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "PSA",
+      "latest_close": 308.1300048828125,
+      "green_line_value": 322.489990234375,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 4.6603657949584845,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "JNJ",
+      "latest_close": 240.39999389648438,
+      "green_line_value": 251.7100067138672,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 4.704664352967028,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "L",
+      "latest_close": 109.66000366210938,
+      "green_line_value": 114.9000015258789,
+      "green_line_date": "2026-02-09",
+      "glv_percent_diff": 4.778403874502239,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "SNA",
+      "latest_close": 372.1400146484375,
+      "green_line_value": 390.1300048828125,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 4.83419936750694,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "DLR",
+      "latest_close": 176.19000244140625,
+      "green_line_value": 184.7899932861328,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 4.881089009341818,
+      "is_within_5pct": true
+    },
+    {
+      "ticker": "BMY",
+      "latest_close": 60.290000915527344,
+      "green_line_value": 63.33000183105469,
+      "green_line_date": "2025-03-11",
+      "glv_percent_diff": 5.042297013374914,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "OMC",
+      "latest_close": 84.93000030517578,
+      "green_line_value": 89.2699966430664,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 5.110086332622017,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CTVA",
+      "latest_close": 76.95999908447266,
+      "green_line_value": 80.90499877929688,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.12603916548143,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SRE",
+      "latest_close": 92.62999725341797,
+      "green_line_value": 97.44999694824219,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 5.2034976117268155,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EIX",
+      "latest_close": 71.76000213623047,
+      "green_line_value": 75.5,
+      "green_line_date": "2026-02-24",
+      "glv_percent_diff": 5.211814036278111,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SPG",
+      "latest_close": 194.8300018310547,
+      "green_line_value": 205.1199951171875,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 5.281523989850238,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CTRA",
+      "latest_close": 31.030000686645508,
+      "green_line_value": 32.66999816894531,
+      "green_line_date": "2026-02-19",
+      "glv_percent_diff": 5.28519963264331,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "COR",
+      "latest_close": 358.4599914550781,
+      "green_line_value": 377.5400085449219,
+      "green_line_date": "2025-11-25",
+      "glv_percent_diff": 5.3227745200777425,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LIN",
+      "latest_close": 484.739990234375,
+      "green_line_value": 510.6499938964844,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 5.345134336777479,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CINF",
+      "latest_close": 165.38999938964844,
+      "green_line_value": 174.27000427246094,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 5.369130488894777,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NEE",
+      "latest_close": 91.0199966430664,
+      "green_line_value": 95.91000366210938,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 5.372453526030176,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CB",
+      "latest_close": 328.0,
+      "green_line_value": 345.6700134277344,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.387199215772675,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PCG",
+      "latest_close": 18.18000030517578,
+      "green_line_value": 19.15999984741211,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.390536445465987,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TRGP",
+      "latest_close": 237.1999969482422,
+      "green_line_value": 250.0,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.396291406593405,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HON",
+      "latest_close": 235.2899932861328,
+      "green_line_value": 248.17999267578125,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.478345767970291,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UNP",
+      "latest_close": 254.11000061035156,
+      "green_line_value": 268.1400146484375,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.521236474120257,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "XOM",
+      "latest_close": 151.2100067138672,
+      "green_line_value": 159.61000061035156,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.555183865826803,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NSC",
+      "latest_close": 302.8399963378906,
+      "green_line_value": 319.94000244140625,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 5.646548114614448,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DVA",
+      "latest_close": 150.75999450683594,
+      "green_line_value": 159.4199981689453,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.744231876923227,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "YUM",
+      "latest_close": 160.0,
+      "green_line_value": 169.38999938964844,
+      "green_line_date": "2026-02-24",
+      "glv_percent_diff": 5.868749618530273,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMGN",
+      "latest_close": 369.5299987792969,
+      "green_line_value": 391.2900085449219,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 5.888563807405863,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WELL",
+      "latest_close": 204.2899932861328,
+      "green_line_value": 216.42999267578125,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 5.942532570670215,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EQIX",
+      "latest_close": 937.2000122070312,
+      "green_line_value": 992.9000244140625,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 5.943236393676752,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MO",
+      "latest_close": 66.51000213623047,
+      "green_line_value": 70.51000213623047,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 6.014133019883112,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PFG",
+      "latest_close": 92.26000213623047,
+      "green_line_value": 97.87999725341797,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 6.091475164816336,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PWR",
+      "latest_close": 540.1900024414062,
+      "green_line_value": 573.969970703125,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 6.253349397258202,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ACGL",
+      "latest_close": 97.20999908447266,
+      "green_line_value": 103.38999938964844,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 6.357371014689077,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ABBV",
+      "latest_close": 230.11000061035156,
+      "green_line_value": 244.80999755859375,
+      "green_line_date": "2025-10-01",
+      "glv_percent_diff": 6.388247755096005,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KO",
+      "latest_close": 77.04000091552734,
+      "green_line_value": 82.0,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 6.438212649959837,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HSY",
+      "latest_close": 224.99000549316406,
+      "green_line_value": 239.47999572753906,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 6.440281737232659,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MSI",
+      "latest_close": 460.760009765625,
+      "green_line_value": 492.2200012207031,
+      "green_line_date": "2025-09-11",
+      "glv_percent_diff": 6.827847640484445,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "D",
+      "latest_close": 63.2400016784668,
+      "green_line_value": 67.56999969482422,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 6.84692900290005,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HWM",
+      "latest_close": 250.1300048828125,
+      "green_line_value": 267.30999755859375,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 6.868425354978978,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "COST",
+      "latest_close": 998.0999755859375,
+      "green_line_value": 1067.0799560546875,
+      "green_line_date": "2025-06-03",
+      "glv_percent_diff": 6.911129361390386,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BG",
+      "latest_close": 116.66999816894531,
+      "green_line_value": 124.77999877929688,
+      "green_line_date": "2026-02-13",
+      "glv_percent_diff": 6.951230597096422,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TXT",
+      "latest_close": 94.95999908447266,
+      "green_line_value": 101.56999969482422,
+      "green_line_date": "2026-02-18",
+      "glv_percent_diff": 6.960826320640091,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PLD",
+      "latest_close": 134.5399932861328,
+      "green_line_value": 143.9499969482422,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 6.994205538643559,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TDY",
+      "latest_close": 647.6400146484375,
+      "green_line_value": 693.3800048828125,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 7.062563955255966,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CL",
+      "latest_close": 93.55999755859375,
+      "green_line_value": 100.18000030517578,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 7.075676484959425,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DGX",
+      "latest_close": 199.2100067138672,
+      "green_line_value": 213.5,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 7.173331059949245,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HII",
+      "latest_close": 429.1099853515625,
+      "green_line_value": 460.0,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 7.198624059780347,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AFL",
+      "latest_close": 111.29000091552734,
+      "green_line_value": 119.31999969482422,
+      "green_line_date": "2026-02-05",
+      "glv_percent_diff": 7.215382076770672,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CAH",
+      "latest_close": 217.77999877929688,
+      "green_line_value": 233.60000610351562,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 7.264214993522476,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WBD",
+      "latest_close": 27.950000762939453,
+      "green_line_value": 30.0,
+      "green_line_date": "2025-12-12",
+      "glv_percent_diff": 7.334523009311546,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GL",
+      "latest_close": 142.17999267578125,
+      "green_line_value": 152.7100067138672,
+      "green_line_date": "2026-02-05",
+      "glv_percent_diff": 7.406115192380092,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GRMN",
+      "latest_close": 243.47999572753906,
+      "green_line_value": 261.69000244140625,
+      "green_line_date": "2025-10-09",
+      "glv_percent_diff": 7.479056609744932,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PEP",
+      "latest_close": 159.42999267578125,
+      "green_line_value": 171.47999572753906,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 7.558178263397932,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EW",
+      "latest_close": 81.63999938964844,
+      "green_line_value": 87.88999938964844,
+      "green_line_date": "2025-12-05",
+      "glv_percent_diff": 7.655561056744043,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SYY",
+      "latest_close": 85.2300033569336,
+      "green_line_value": 91.8499984741211,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 7.767212080778303,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GE",
+      "latest_close": 323.1099853515625,
+      "green_line_value": 348.4800109863281,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 7.851823461030323,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BEN",
+      "latest_close": 26.239999771118164,
+      "green_line_value": 28.31999969482422,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 7.926829046681122,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SBUX",
+      "latest_close": 98.98999786376953,
+      "green_line_value": 106.86000061035156,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 7.950300956075142,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ABNB",
+      "latest_close": 133.22999572753906,
+      "green_line_value": 143.8800048828125,
+      "green_line_date": "2025-06-06",
+      "glv_percent_diff": 7.993702241838357,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "REGN",
+      "latest_close": 759.8599853515625,
+      "green_line_value": 821.1099853515625,
+      "green_line_date": "2026-01-09",
+      "glv_percent_diff": 8.06069554664885,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MRK",
+      "latest_close": 115.79000091552734,
+      "green_line_value": 125.13999938964844,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 8.074961913975827,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TSN",
+      "latest_close": 61.43000030517578,
+      "green_line_value": 66.41000366210938,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 8.106793638602674,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DG",
+      "latest_close": 146.30999755859375,
+      "green_line_value": 158.22999572753906,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 8.147083841055789,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CSX",
+      "latest_close": 39.95000076293945,
+      "green_line_value": 43.349998474121094,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 8.510632406134338,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BRK-B",
+      "latest_close": 498.9800109863281,
+      "green_line_value": 542.0700073242188,
+      "green_line_date": "2025-05-02",
+      "glv_percent_diff": 8.635615733927922,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MCK",
+      "latest_close": 919.260009765625,
+      "green_line_value": 999.0,
+      "green_line_date": "2026-03-03",
+      "glv_percent_diff": 8.674367359318236,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HAL",
+      "latest_close": 34.04999923706055,
+      "green_line_value": 37.029998779296875,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 8.7518343876873,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FTV",
+      "latest_close": 57.38999938964844,
+      "green_line_value": 62.41999816894531,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 8.764591100874183,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WMT",
+      "latest_close": 123.80000305175781,
+      "green_line_value": 134.69000244140625,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 8.796445170599544,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WAB",
+      "latest_close": 244.67999267578125,
+      "green_line_value": 266.2699890136719,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 8.823768589244212,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LH",
+      "latest_close": 269.6700134277344,
+      "green_line_value": 293.7200012207031,
+      "green_line_date": "2025-10-21",
+      "glv_percent_diff": 8.918302590367029,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FAST",
+      "latest_close": 46.459999084472656,
+      "green_line_value": 50.630001068115234,
+      "green_line_date": "2025-08-25",
+      "glv_percent_diff": 8.975467210106402,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AME",
+      "latest_close": 221.97999572753906,
+      "green_line_value": 242.0500030517578,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 9.041358550548367,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EBAY",
+      "latest_close": 92.70999908447266,
+      "green_line_value": 101.1500015258789,
+      "green_line_date": "2025-08-15",
+      "glv_percent_diff": 9.10365928675735,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HST",
+      "latest_close": 19.229999542236328,
+      "green_line_value": 21.0,
+      "green_line_date": "2026-02-19",
+      "glv_percent_diff": 9.204370774300246,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BALL",
+      "latest_close": 62.529998779296875,
+      "green_line_value": 68.29000091552734,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 9.211582038503979,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SJM",
+      "latest_close": 111.20999908447266,
+      "green_line_value": 121.4800033569336,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 9.234784962690332,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CVS",
+      "latest_close": 77.91999816894531,
+      "green_line_value": 85.1500015258789,
+      "green_line_date": "2025-10-29",
+      "glv_percent_diff": 9.278751959487444,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GILD",
+      "latest_close": 143.92999267578125,
+      "green_line_value": 157.2899932861328,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 9.282290898497084,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ITW",
+      "latest_close": 277.1600036621094,
+      "green_line_value": 303.1600036621094,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 9.380862915450477,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FDX",
+      "latest_close": 359.1000061035156,
+      "green_line_value": 392.8599853515625,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 9.40127504155906,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ECL",
+      "latest_close": 282.69000244140625,
+      "green_line_value": 309.2699890136719,
+      "green_line_date": "2026-02-24",
+      "glv_percent_diff": 9.402520903714985,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BIIB",
+      "latest_close": 184.8699951171875,
+      "green_line_value": 202.41000366210938,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 9.487753020063323,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PEG",
+      "latest_close": 83.3499984741211,
+      "green_line_value": 91.26000213623047,
+      "green_line_date": "2025-08-05",
+      "glv_percent_diff": 9.490106546990893,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PCAR",
+      "latest_close": 120.43000030517578,
+      "green_line_value": 131.8800048828125,
+      "green_line_date": "2026-02-04",
+      "glv_percent_diff": 9.507601551624862,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GWW",
+      "latest_close": 1112.7900390625,
+      "green_line_value": 1218.6300048828125,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 9.511225128280284,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EXR",
+      "latest_close": 146.6199951171875,
+      "green_line_value": 160.5800018310547,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 9.521216190676798,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IRM",
+      "latest_close": 105.18000030517578,
+      "green_line_value": 115.23999786376953,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 9.564553650318548,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IEX",
+      "latest_close": 197.89999389648438,
+      "green_line_value": 217.16000366210938,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 9.732193208504766,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MSCI",
+      "latest_close": 569.239990234375,
+      "green_line_value": 626.280029296875,
+      "green_line_date": "2026-02-02",
+      "glv_percent_diff": 10.020385082048561,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BA",
+      "latest_close": 231.11000061035156,
+      "green_line_value": 254.35000610351562,
+      "green_line_date": "2026-01-27",
+      "glv_percent_diff": 10.055819926350313,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AIZ",
+      "latest_close": 222.91000366210938,
+      "green_line_value": 246.30999755859375,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 10.497507295345287,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "JBHT",
+      "latest_close": 213.38999938964844,
+      "green_line_value": 236.0,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 10.59562335396322,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ULTA",
+      "latest_close": 646.3400268554688,
+      "green_line_value": 714.969970703125,
+      "green_line_date": "2026-02-18",
+      "glv_percent_diff": 10.618241327486736,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "JCI",
+      "latest_close": 132.39999389648438,
+      "green_line_value": 146.49000549316406,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 10.642003207111795,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EG",
+      "latest_close": 334.1099853515625,
+      "green_line_value": 370.2099914550781,
+      "green_line_date": "2025-03-28",
+      "glv_percent_diff": 10.804827058829117,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SYK",
+      "latest_close": 364.55999755859375,
+      "green_line_value": 404.8699951171875,
+      "green_line_date": "2025-07-23",
+      "glv_percent_diff": 11.057164205766965,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AVY",
+      "latest_close": 179.63999938964844,
+      "green_line_value": 199.5399932861328,
+      "green_line_date": "2026-02-24",
+      "glv_percent_diff": 11.07770761751132,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CMCSA",
+      "latest_close": 31.90999984741211,
+      "green_line_value": 35.59512710571289,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 11.548502901668437,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BK",
+      "latest_close": 115.2300033569336,
+      "green_line_value": 128.75999450683594,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 11.741725901015709,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HLT",
+      "latest_close": 298.6400146484375,
+      "green_line_value": 333.8599853515625,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 11.793453313544187,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SLB",
+      "latest_close": 46.900001525878906,
+      "green_line_value": 52.45000076293945,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 11.833686687617949,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AIG",
+      "latest_close": 78.72000122070312,
+      "green_line_value": 88.06999969482422,
+      "green_line_date": "2025-04-02",
+      "glv_percent_diff": 11.877538527860276,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NDSN",
+      "latest_close": 272.8399963378906,
+      "green_line_value": 305.2799987792969,
+      "green_line_date": "2026-02-19",
+      "glv_percent_diff": 11.889753290141481,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TKO",
+      "latest_close": 202.67999267578125,
+      "green_line_value": 226.94000244140625,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 11.969612513472274,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RSG",
+      "latest_close": 231.0500030517578,
+      "green_line_value": 258.75,
+      "green_line_date": "2025-06-03",
+      "glv_percent_diff": 11.98874554528228,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BKR",
+      "latest_close": 59.810001373291016,
+      "green_line_value": 67.0,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 12.021398531383044,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PH",
+      "latest_close": 923.719970703125,
+      "green_line_value": 1034.9599609375,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 12.042609639553469,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AAPL",
+      "latest_close": 257.4599914550781,
+      "green_line_value": 288.6199951171875,
+      "green_line_date": "2025-12-03",
+      "glv_percent_diff": 12.102852752384328,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BDX",
+      "latest_close": 167.1199951171875,
+      "green_line_value": 187.35000610351562,
+      "green_line_date": "2026-02-24",
+      "glv_percent_diff": 12.105081125775813,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PKG",
+      "latest_close": 222.52000427246094,
+      "green_line_value": 249.50999450683594,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 12.129242187739468,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CSCO",
+      "latest_close": 78.63999938964844,
+      "green_line_value": 88.19000244140625,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 12.143951075634037,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LYV",
+      "latest_close": 156.1300048828125,
+      "green_line_value": 175.25,
+      "green_line_date": "2025-09-12",
+      "glv_percent_diff": 12.24620157511589,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DRI",
+      "latest_close": 203.17999267578125,
+      "green_line_value": 228.27000427246094,
+      "green_line_date": "2025-06-20",
+      "glv_percent_diff": 12.348662516548254,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TPR",
+      "latest_close": 144.14999389648438,
+      "green_line_value": 161.97000122070312,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 12.362128393162115,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PM",
+      "latest_close": 169.97999572753906,
+      "green_line_value": 191.3000030517578,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 12.542656700846486,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CTAS",
+      "latest_close": 203.61000061035156,
+      "green_line_value": 229.24000549316406,
+      "green_line_date": "2025-06-06",
+      "glv_percent_diff": 12.587792743962826,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SCHW",
+      "latest_close": 95.2300033569336,
+      "green_line_value": 107.5,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 12.88459121131916,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MGM",
+      "latest_close": 35.56999969482422,
+      "green_line_value": 40.15999984741211,
+      "green_line_date": "2025-08-28",
+      "glv_percent_diff": 12.904133235783469,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WRB",
+      "latest_close": 69.91999816894531,
+      "green_line_value": 78.95999908447266,
+      "green_line_date": "2025-11-21",
+      "glv_percent_diff": 12.929063432874093,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PHM",
+      "latest_close": 127.83999633789062,
+      "green_line_value": 144.5,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 13.031918131533535,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AWK",
+      "latest_close": 137.49000549316406,
+      "green_line_value": 155.5,
+      "green_line_date": "2025-04-04",
+      "glv_percent_diff": 13.099129963836816,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CHRW",
+      "latest_close": 179.63999938964844,
+      "green_line_value": 203.33999633789062,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 13.193051118217646,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HUBB",
+      "latest_close": 471.5400085449219,
+      "green_line_value": 533.7999877929688,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 13.203541188407048,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HAS",
+      "latest_close": 94.48999786376953,
+      "green_line_value": 106.9800033569336,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 13.218336094336106,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "STT",
+      "latest_close": 121.04000091552734,
+      "green_line_value": 137.0500030517578,
+      "green_line_date": "2026-01-15",
+      "glv_percent_diff": 13.227034050837208,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TT",
+      "latest_close": 423.1300048828125,
+      "green_line_value": 479.3699951171875,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 13.291420978276141,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MRNA",
+      "latest_close": 52.52000045776367,
+      "green_line_value": 59.54999923706055,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 13.38537455830825,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GEV",
+      "latest_close": 789.22998046875,
+      "green_line_value": 894.9299926757812,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 13.39280245591437,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ROL",
+      "latest_close": 58.279998779296875,
+      "green_line_value": 66.13999938964844,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 13.486617664693078,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MTB",
+      "latest_close": 210.4600067138672,
+      "green_line_value": 239.0,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 13.560768020374825,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AKAM",
+      "latest_close": 99.88999938964844,
+      "green_line_value": 113.5,
+      "green_line_date": "2026-02-13",
+      "glv_percent_diff": 13.624988180510453,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NTRS",
+      "latest_close": 138.58999633789062,
+      "green_line_value": 157.60000610351562,
+      "green_line_date": "2026-01-22",
+      "glv_percent_diff": 13.716725786814706,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VRTX",
+      "latest_close": 456.69000244140625,
+      "green_line_value": 519.6799926757812,
+      "green_line_date": "2025-03-14",
+      "glv_percent_diff": 13.792723707030715,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EXPD",
+      "latest_close": 146.86000061035156,
+      "green_line_value": 167.19000244140625,
+      "green_line_date": "2026-02-03",
+      "glv_percent_diff": 13.84311708195765,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ICE",
+      "latest_close": 166.19000244140625,
+      "green_line_value": 189.35000610351562,
+      "green_line_date": "2025-08-08",
+      "glv_percent_diff": 13.935858548576,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DOV",
+      "latest_close": 208.4199981689453,
+      "green_line_value": 237.5399932861328,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 13.971785516274126,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "JKHY",
+      "latest_close": 171.8300018310547,
+      "green_line_value": 196.0,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 14.066227033338185,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ODFL",
+      "latest_close": 193.97000122070312,
+      "green_line_value": 221.6300048828125,
+      "green_line_date": "2026-03-04",
+      "glv_percent_diff": 14.259938901911562,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MAR",
+      "latest_close": 323.79998779296875,
+      "green_line_value": 370.0,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 14.2680710156699,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DE",
+      "latest_close": 589.77001953125,
+      "green_line_value": 674.1900024414062,
+      "green_line_date": "2026-02-19",
+      "glv_percent_diff": 14.314051259718724,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IFF",
+      "latest_close": 73.7699966430664,
+      "green_line_value": 84.44999694824219,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 14.477430922019144,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LLY",
+      "latest_close": 990.3300170898438,
+      "green_line_value": 1133.949951171875,
+      "green_line_date": "2026-01-08",
+      "glv_percent_diff": 14.502229721771817,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CMI",
+      "latest_close": 539.22998046875,
+      "green_line_value": 617.97998046875,
+      "green_line_date": "2026-02-04",
+      "glv_percent_diff": 14.604158309510723,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VICI",
+      "latest_close": 29.670000076293945,
+      "green_line_value": 34.029998779296875,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 14.6949736831532,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DELL",
+      "latest_close": 146.47999572753906,
+      "green_line_value": 168.0800018310547,
+      "green_line_date": "2025-11-03",
+      "glv_percent_diff": 14.74604501197067,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "STLD",
+      "latest_close": 181.61000061035156,
+      "green_line_value": 208.47000122070312,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 14.789934761346272,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ORLY",
+      "latest_close": 94.5999984741211,
+      "green_line_value": 108.72000122070312,
+      "green_line_date": "2025-09-30",
+      "glv_percent_diff": 14.926007372446964,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ADI",
+      "latest_close": 315.80999755859375,
+      "green_line_value": 363.20001220703125,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 15.005862706941379,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RL",
+      "latest_close": 338.3599853515625,
+      "green_line_value": 389.1499938964844,
+      "green_line_date": "2026-02-20",
+      "glv_percent_diff": 15.010642730744323,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HSIC",
+      "latest_close": 77.5999984741211,
+      "green_line_value": 89.29000091552734,
+      "green_line_date": "2026-02-24",
+      "glv_percent_diff": 15.064436432050654,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SHW",
+      "latest_close": 329.8800048828125,
+      "green_line_value": 379.6499938964844,
+      "green_line_date": "2025-08-22",
+      "glv_percent_diff": 15.087300920633945,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NDAQ",
+      "latest_close": 88.43000030517578,
+      "green_line_value": 101.79000091552734,
+      "green_line_date": "2026-01-16",
+      "glv_percent_diff": 15.107995662383376,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CPAY",
+      "latest_close": 314.3999938964844,
+      "green_line_value": 361.989990234375,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 15.136767576897455,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MA",
+      "latest_close": 522.3400268554688,
+      "green_line_value": 601.77001953125,
+      "green_line_date": "2025-08-22",
+      "glv_percent_diff": 15.20656824903053,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DOW",
+      "latest_close": 33.279998779296875,
+      "green_line_value": 38.36399841308594,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 15.27644176763541,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AOS",
+      "latest_close": 71.01000213623047,
+      "green_line_value": 81.87000274658203,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 15.293621016257669,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MNST",
+      "latest_close": 75.61000061035156,
+      "green_line_value": 87.37999725341797,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 15.566719412848421,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MMM",
+      "latest_close": 153.41000366210938,
+      "green_line_value": 177.41000366210938,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 15.644351363722537,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CHD",
+      "latest_close": 100.69999694824219,
+      "green_line_value": 116.45999908447266,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 15.650449467571285,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LDOS",
+      "latest_close": 177.88999938964844,
+      "green_line_value": 205.77000427246094,
+      "green_line_date": "2025-11-04",
+      "glv_percent_diff": 15.672609465664463,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MCO",
+      "latest_close": 471.9700012207031,
+      "green_line_value": 546.8800048828125,
+      "green_line_date": "2026-01-15",
+      "glv_percent_diff": 15.871772245770316,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NEM",
+      "latest_close": 116.29000091552734,
+      "green_line_value": 134.8800048828125,
+      "green_line_date": "2026-01-29",
+      "glv_percent_diff": 15.985900611342219,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CAT",
+      "latest_close": 680.9000244140625,
+      "green_line_value": 789.8099975585938,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 15.995002091276463,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RMD",
+      "latest_close": 252.8699951171875,
+      "green_line_value": 293.80999755859375,
+      "green_line_date": "2025-08-22",
+      "glv_percent_diff": 16.190138502764405,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VTRS",
+      "latest_close": 14.15999984741211,
+      "green_line_value": 16.469999313354492,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 16.313555726235123,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LOW",
+      "latest_close": 251.88999938964844,
+      "green_line_value": 293.05999755859375,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 16.34443537603868,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DD",
+      "latest_close": 45.2599983215332,
+      "green_line_value": 52.65999984741211,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 16.34998188313726,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KEYS",
+      "latest_close": 272.42999267578125,
+      "green_line_value": 317.0,
+      "green_line_date": "2026-03-02",
+      "glv_percent_diff": 16.36016904249654,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WTW",
+      "latest_close": 302.94000244140625,
+      "green_line_value": 352.7900085449219,
+      "green_line_date": "2025-10-07",
+      "glv_percent_diff": 16.455405592451417,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GM",
+      "latest_close": 75.20999908447266,
+      "green_line_value": 87.62000274658203,
+      "green_line_date": "2026-02-04",
+      "glv_percent_diff": 16.500470433686605,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "JPM",
+      "latest_close": 289.4800109863281,
+      "green_line_value": 337.25,
+      "green_line_date": "2026-01-05",
+      "glv_percent_diff": 16.501999171171793,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MLM",
+      "latest_close": 609.989990234375,
+      "green_line_value": 710.969970703125,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 16.554366806896407,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RF",
+      "latest_close": 27.040000915527344,
+      "green_line_value": 31.530000686645508,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 16.605028177124964,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EQR",
+      "latest_close": 62.720001220703125,
+      "green_line_value": 73.13999938964844,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 16.613517165407508,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NUE",
+      "latest_close": 168.75,
+      "green_line_value": 196.89999389648438,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 16.681477864583332,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "JBL",
+      "latest_close": 241.08999633789062,
+      "green_line_value": 281.3699951171875,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 16.70745339547144,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VLTO",
+      "latest_close": 94.33000183105469,
+      "green_line_value": 110.11000061035156,
+      "green_line_date": "2025-08-22",
+      "glv_percent_diff": 16.728504688846396,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IR",
+      "latest_close": 86.43000030517578,
+      "green_line_value": 100.95999908447266,
+      "green_line_date": "2026-02-13",
+      "glv_percent_diff": 16.811290903613198,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LYB",
+      "latest_close": 67.11000061035156,
+      "green_line_value": 78.41000366210938,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 16.83803151391242,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "USB",
+      "latest_close": 52.369998931884766,
+      "green_line_value": 61.189998626708984,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 16.84170302599392,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RJF",
+      "latest_close": 152.0500030517578,
+      "green_line_value": 177.66000366210938,
+      "green_line_date": "2025-09-23",
+      "glv_percent_diff": 16.843143766089845,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "STE",
+      "latest_close": 230.50999450683594,
+      "green_line_value": 269.44000244140625,
+      "green_line_date": "2026-01-16",
+      "glv_percent_diff": 16.88864208159782,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GOOGL",
+      "latest_close": 298.5199890136719,
+      "green_line_value": 349.0,
+      "green_line_date": "2026-02-03",
+      "glv_percent_diff": 16.91009407883108,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CPT",
+      "latest_close": 106.52999877929688,
+      "green_line_value": 124.5999984741211,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 16.96235792911316,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MDT",
+      "latest_close": 90.9000015258789,
+      "green_line_value": 106.33000183105469,
+      "green_line_date": "2025-11-26",
+      "glv_percent_diff": 16.97469752053075,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "INCY",
+      "latest_close": 95.94000244140625,
+      "green_line_value": 112.29000091552734,
+      "green_line_date": "2026-01-07",
+      "glv_percent_diff": 17.041899164122476,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "APD",
+      "latest_close": 272.17999267578125,
+      "green_line_value": 318.6600036621094,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 17.076938877610583,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PG",
+      "latest_close": 153.6300048828125,
+      "green_line_value": 179.99000549316406,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 17.158106992484132,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FITB",
+      "latest_close": 47.29999923706055,
+      "green_line_value": 55.439998626708984,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 17.2093013127801,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FIX",
+      "latest_close": 1279.06005859375,
+      "green_line_value": 1500.0,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 17.273617444450593,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "COO",
+      "latest_close": 76.55000305175781,
+      "green_line_value": 89.83000183105469,
+      "green_line_date": "2025-12-05",
+      "glv_percent_diff": 17.348136185334777,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GOOG",
+      "latest_close": 298.29998779296875,
+      "green_line_value": 350.1499938964844,
+      "green_line_date": "2026-02-03",
+      "glv_percent_diff": 17.381833129507687,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ETN",
+      "latest_close": 347.75,
+      "green_line_value": 408.45001220703125,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 17.455071806479154,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "C",
+      "latest_close": 106.52999877929688,
+      "green_line_value": 125.16000366210938,
+      "green_line_date": "2026-02-09",
+      "glv_percent_diff": 17.48803632431194,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FCX",
+      "latest_close": 59.36000061035156,
+      "green_line_value": 69.75,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 17.503368064043727,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KEY",
+      "latest_close": 19.860000610351562,
+      "green_line_value": 23.350000381469727,
+      "green_line_date": "2026-02-09",
+      "glv_percent_diff": 17.573009385000134,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GNRC",
+      "latest_close": 204.02000427246094,
+      "green_line_value": 241.08999633789062,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 18.169783006142932,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EME",
+      "latest_close": 705.7899780273438,
+      "green_line_value": 835.0,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 18.307148867966838,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BAC",
+      "latest_close": 48.63999938964844,
+      "green_line_value": 57.54999923706055,
+      "green_line_date": "2026-01-05",
+      "glv_percent_diff": 18.318256495102535,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "V",
+      "latest_close": 317.3599853515625,
+      "green_line_value": 375.510009765625,
+      "green_line_date": "2025-06-11",
+      "glv_percent_diff": 18.32304861926608,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MET",
+      "latest_close": 71.83000183105469,
+      "green_line_value": 85.0,
+      "green_line_date": "2025-03-25",
+      "glv_percent_diff": 18.334954522096993,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMP",
+      "latest_close": 464.8900146484375,
+      "green_line_value": 550.1799926757812,
+      "green_line_date": "2026-02-04",
+      "glv_percent_diff": 18.34627015851101,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PNC",
+      "latest_close": 206.1199951171875,
+      "green_line_value": 243.94000244140625,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 18.348538822115028,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EXE",
+      "latest_close": 106.83999633789062,
+      "green_line_value": 126.62100219726562,
+      "green_line_date": "2025-12-05",
+      "glv_percent_diff": 18.514607391800986,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CFG",
+      "latest_close": 58.040000915527344,
+      "green_line_value": 68.79000091552734,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 18.521708873929516,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ROK",
+      "latest_close": 369.8299865722656,
+      "green_line_value": 438.7200012207031,
+      "green_line_date": "2026-02-04",
+      "glv_percent_diff": 18.627482126838363,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IBKR",
+      "latest_close": 66.69999694824219,
+      "green_line_value": 79.18000030517578,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 18.71065056662269,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WSM",
+      "latest_close": 186.52000427246094,
+      "green_line_value": 222.0,
+      "green_line_date": "2026-02-20",
+      "glv_percent_diff": 19.022086057703124,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "OKE",
+      "latest_close": 86.93000030517578,
+      "green_line_value": 103.63999938964844,
+      "green_line_date": "2025-03-25",
+      "glv_percent_diff": 19.222361700000764,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HD",
+      "latest_close": 357.9200134277344,
+      "green_line_value": 426.75,
+      "green_line_date": "2025-09-17",
+      "glv_percent_diff": 19.230549840757284,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HBAN",
+      "latest_close": 16.309999465942383,
+      "green_line_value": 19.459999084472656,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 19.31330301455818,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NVDA",
+      "latest_close": 177.82000732421875,
+      "green_line_value": 212.19000244140625,
+      "green_line_date": "2025-10-29",
+      "glv_percent_diff": 19.328530931010917,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EMR",
+      "latest_close": 138.36000061035156,
+      "green_line_value": 165.14999389648438,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 19.36252758597378,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AON",
+      "latest_close": 340.6000061035156,
+      "green_line_value": 407.07000732421875,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 19.515560783783858,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TXN",
+      "latest_close": 193.22999572753906,
+      "green_line_value": 231.32000732421875,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 19.712266438378396,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ALGN",
+      "latest_close": 174.0,
+      "green_line_value": 208.30999755859375,
+      "green_line_date": "2025-07-29",
+      "glv_percent_diff": 19.71838940149066,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "OTIS",
+      "latest_close": 89.22000122070312,
+      "green_line_value": 106.8280029296875,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 19.735486962645897,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GS",
+      "latest_close": 821.4199829101562,
+      "green_line_value": 984.7000122070312,
+      "green_line_date": "2026-01-16",
+      "glv_percent_diff": 19.877776617802827,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MS",
+      "latest_close": 160.27000427246094,
+      "green_line_value": 192.67999267578125,
+      "green_line_date": "2026-01-16",
+      "glv_percent_diff": 20.22211738899248,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VMC",
+      "latest_close": 274.989990234375,
+      "green_line_value": 331.0899963378906,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 20.400744789183555,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AZO",
+      "latest_close": 3641.2900390625,
+      "green_line_value": 4388.10986328125,
+      "green_line_date": "2025-09-11",
+      "glv_percent_diff": 20.50975934921759,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMCR",
+      "latest_close": 43.279998779296875,
+      "green_line_value": 52.25,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 20.725511722966946,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UPS",
+      "latest_close": 102.36000061035156,
+      "green_line_value": 123.69999694824219,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 20.847983793126836,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GEHC",
+      "latest_close": 74.2699966430664,
+      "green_line_value": 89.7699966430664,
+      "green_line_date": "2026-01-08",
+      "glv_percent_diff": 20.8698003239334,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FFIV",
+      "latest_close": 286.2200012207031,
+      "green_line_value": 346.0,
+      "green_line_date": "2025-10-10",
+      "glv_percent_diff": 20.8860312082805,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TFC",
+      "latest_close": 46.4900016784668,
+      "green_line_value": 56.20000076293945,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 20.886209365249663,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMZN",
+      "latest_close": 213.2100067138672,
+      "green_line_value": 258.6000061035156,
+      "green_line_date": "2025-11-03",
+      "glv_percent_diff": 21.288869171400044,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ESS",
+      "latest_close": 255.1300048828125,
+      "green_line_value": 310.1000061035156,
+      "green_line_date": "2025-03-27",
+      "glv_percent_diff": 21.54587863781534,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WFC",
+      "latest_close": 80.41999816894531,
+      "green_line_value": 97.76000213623047,
+      "green_line_date": "2026-01-05",
+      "glv_percent_diff": 21.561805971267862,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ZBH",
+      "latest_close": 94.11000061035156,
+      "green_line_value": 114.44000244140625,
+      "green_line_date": "2025-04-03",
+      "glv_percent_diff": 21.602381998941887,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EXPE",
+      "latest_close": 249.6199951171875,
+      "green_line_value": 303.79998779296875,
+      "green_line_date": "2026-01-09",
+      "glv_percent_diff": 21.704989077636075,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ALLE",
+      "latest_close": 150.3699951171875,
+      "green_line_value": 183.11000061035156,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 21.77296439203105,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TEL",
+      "latest_close": 205.85000610351562,
+      "green_line_value": 250.6699981689453,
+      "green_line_date": "2025-11-05",
+      "glv_percent_diff": 21.773131278359592,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "F",
+      "latest_close": 12.149999618530273,
+      "green_line_value": 14.800000190734863,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 21.810704982764005,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MDLZ",
+      "latest_close": 58.400001525878906,
+      "green_line_value": 71.1500015258789,
+      "green_line_date": "2025-07-23",
+      "glv_percent_diff": 21.83219121038904,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMAT",
+      "latest_close": 324.739990234375,
+      "green_line_value": 395.95001220703125,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 21.928319305935112,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DPZ",
+      "latest_close": 408.4100036621094,
+      "green_line_value": 499.0799865722656,
+      "green_line_date": "2025-05-19",
+      "glv_percent_diff": 22.200725275370683,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "APTV",
+      "latest_close": 72.69999694824219,
+      "green_line_value": 88.93000030517578,
+      "green_line_date": "2026-01-13",
+      "glv_percent_diff": 22.324627287795256,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SWK",
+      "latest_close": 76.08000183105469,
+      "green_line_value": 93.37000274658203,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 22.72607846924345,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UDR",
+      "latest_close": 37.25,
+      "green_line_value": 45.72999954223633,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 22.765099442245177,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MPWR",
+      "latest_close": 1023.1599731445312,
+      "green_line_value": 1256.219970703125,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 22.778451432410733,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DIS",
+      "latest_close": 101.54000091552734,
+      "green_line_value": 124.69000244140625,
+      "green_line_date": "2025-06-30",
+      "glv_percent_diff": 22.7988982835816,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SW",
+      "latest_close": 42.849998474121094,
+      "green_line_value": 52.650001525878906,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 22.870486349436963,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DLTR",
+      "latest_close": 115.79000091552734,
+      "green_line_value": 142.39999389648438,
+      "green_line_date": "2026-01-15",
+      "glv_percent_diff": 22.981252932513495,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MU",
+      "latest_close": 370.29998779296875,
+      "green_line_value": 455.5,
+      "green_line_date": "2026-01-30",
+      "glv_percent_diff": 23.008375645603795,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TMUS",
+      "latest_close": 221.57000732421875,
+      "green_line_value": 272.6000061035156,
+      "green_line_date": "2025-04-03",
+      "glv_percent_diff": 23.031094955295888,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NRG",
+      "latest_close": 154.32000732421875,
+      "green_line_value": 189.9600067138672,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 23.0948663155326,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "J",
+      "latest_close": 136.7899932861328,
+      "green_line_value": 168.44000244140625,
+      "green_line_date": "2025-10-24",
+      "glv_percent_diff": 23.137664089995962,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DOC",
+      "latest_close": 17.280000686645508,
+      "green_line_value": 21.280000686645508,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 23.14814722832342,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ISRG",
+      "latest_close": 490.1600036621094,
+      "green_line_value": 603.8800048828125,
+      "green_line_date": "2026-01-07",
+      "glv_percent_diff": 23.20058763894896,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PRU",
+      "latest_close": 97.12000274658203,
+      "green_line_value": 119.76000213623047,
+      "green_line_date": "2026-01-08",
+      "glv_percent_diff": 23.311366092856925,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "META",
+      "latest_close": 644.8599853515625,
+      "green_line_value": 796.25,
+      "green_line_date": "2025-08-15",
+      "glv_percent_diff": 23.476416289949086,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CRH",
+      "latest_close": 106.41000366210938,
+      "green_line_value": 131.5500030517578,
+      "green_line_date": "2026-01-09",
+      "glv_percent_diff": 23.62559771116738,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PNR",
+      "latest_close": 92.16999816894531,
+      "green_line_value": 113.94999694824219,
+      "green_line_date": "2025-10-03",
+      "glv_percent_diff": 23.630247598979746,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NVR",
+      "latest_close": 6958.830078125,
+      "green_line_value": 8618.2802734375,
+      "green_line_date": "2025-09-05",
+      "glv_percent_diff": 23.846683662085127,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ANET",
+      "latest_close": 132.88999938964844,
+      "green_line_value": 164.94000244140625,
+      "green_line_date": "2025-10-30",
+      "glv_percent_diff": 24.117693730875562,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DHR",
+      "latest_close": 195.5,
+      "green_line_value": 242.8000030517578,
+      "green_line_date": "2026-01-22",
+      "glv_percent_diff": 24.194374962535967,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMT",
+      "latest_close": 188.58999633789062,
+      "green_line_value": 234.3300018310547,
+      "green_line_date": "2025-07-24",
+      "glv_percent_diff": 24.253675370571177,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "XYZ",
+      "latest_close": 66.33000183105469,
+      "green_line_value": 82.5,
+      "green_line_date": "2025-08-08",
+      "glv_percent_diff": 24.378106019250502,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CIEN",
+      "latest_close": 294.1700134277344,
+      "green_line_value": 365.8999938964844,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 24.383851920505535,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MAS",
+      "latest_close": 63.65999984741211,
+      "green_line_value": 79.19000244140625,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 24.395228764087822,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SBAC",
+      "latest_close": 196.5800018310547,
+      "green_line_value": 245.16000366210938,
+      "green_line_date": "2025-05-06",
+      "glv_percent_diff": 24.712585908308945,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AES",
+      "latest_close": 14.149999618530273,
+      "green_line_value": 17.649999618530273,
+      "green_line_date": "2026-02-27",
+      "glv_percent_diff": 24.734982998985668,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TRMB",
+      "latest_close": 70.08000183105469,
+      "green_line_value": 87.5,
+      "green_line_date": "2025-08-06",
+      "glv_percent_diff": 24.857302673793534,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AVB",
+      "latest_close": 177.88999938964844,
+      "green_line_value": 222.3800048828125,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 25.009840713818658,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PPG",
+      "latest_close": 106.69999694824219,
+      "green_line_value": 133.42999267578125,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 25.051543104078245,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IVZ",
+      "latest_close": 23.670000076293945,
+      "green_line_value": 29.610000610351562,
+      "green_line_date": "2026-01-22",
+      "glv_percent_diff": 25.095059209596986,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HPE",
+      "latest_close": 21.1299991607666,
+      "green_line_value": 26.440000534057617,
+      "green_line_date": "2025-10-08",
+      "glv_percent_diff": 25.130154208195282,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TTWO",
+      "latest_close": 211.5,
+      "green_line_value": 264.7900085449219,
+      "green_line_date": "2025-10-15",
+      "glv_percent_diff": 25.19622153424202,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "XYL",
+      "latest_close": 123.1500015258789,
+      "green_line_value": 154.27000427246094,
+      "green_line_date": "2025-10-30",
+      "glv_percent_diff": 25.269997857078735,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DHI",
+      "latest_close": 147.25999450683594,
+      "green_line_value": 184.5500030517578,
+      "green_line_date": "2025-09-08",
+      "glv_percent_diff": 25.322565486847715,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NTAP",
+      "latest_close": 101.05999755859375,
+      "green_line_value": 126.66000366210938,
+      "green_line_date": "2025-09-19",
+      "glv_percent_diff": 25.33149289724943,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TDG",
+      "latest_close": 1294.530029296875,
+      "green_line_value": 1623.8299560546875,
+      "green_line_date": "2025-07-30",
+      "glv_percent_diff": 25.437797448134287,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AVGO",
+      "latest_close": 330.4800109863281,
+      "green_line_value": 414.6099853515625,
+      "green_line_date": "2025-12-10",
+      "glv_percent_diff": 25.456902556419607,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IBM",
+      "latest_close": 258.8500061035156,
+      "green_line_value": 324.8999938964844,
+      "green_line_date": "2025-11-12",
+      "glv_percent_diff": 25.516703200908935,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FOX",
+      "latest_close": 54.310001373291016,
+      "green_line_value": 68.17500305175781,
+      "green_line_date": "2026-01-06",
+      "glv_percent_diff": 25.529370885424857,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TSLA",
+      "latest_close": 396.7300109863281,
+      "green_line_value": 498.8299865722656,
+      "green_line_date": "2025-12-22",
+      "glv_percent_diff": 25.73537992049107,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "INTC",
+      "latest_close": 43.41999816894531,
+      "green_line_value": 54.599998474121094,
+      "green_line_date": "2026-01-22",
+      "glv_percent_diff": 25.748504782692272,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KLAC",
+      "latest_close": 1344.550048828125,
+      "green_line_value": 1693.3499755859375,
+      "green_line_date": "2026-01-29",
+      "glv_percent_diff": 25.941758513327002,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MTD",
+      "latest_close": 1209.6500244140625,
+      "green_line_value": 1525.1700439453125,
+      "green_line_date": "2025-11-25",
+      "glv_percent_diff": 26.083578982613876,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ADSK",
+      "latest_close": 260.989990234375,
+      "green_line_value": 329.0899963378906,
+      "green_line_date": "2025-09-08",
+      "glv_percent_diff": 26.09295706795508,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "URI",
+      "latest_close": 809.5999755859375,
+      "green_line_value": 1021.469970703125,
+      "green_line_date": "2025-10-16",
+      "glv_percent_diff": 26.16971362478727,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TER",
+      "latest_close": 273.04998779296875,
+      "green_line_value": 344.9200134277344,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 26.32119716088716,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WDC",
+      "latest_close": 245.25,
+      "green_line_value": 309.8999938964844,
+      "green_line_date": "2026-02-18",
+      "glv_percent_diff": 26.36085378042176,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IDXX",
+      "latest_close": 608.4099731445312,
+      "green_line_value": 769.97998046875,
+      "green_line_date": "2025-11-26",
+      "glv_percent_diff": 26.556107633994504,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "APH",
+      "latest_close": 131.8699951171875,
+      "green_line_value": 167.0399932861328,
+      "green_line_date": "2026-01-27",
+      "glv_percent_diff": 26.670205104422102,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CDNS",
+      "latest_close": 296.94000244140625,
+      "green_line_value": 376.45001220703125,
+      "green_line_date": "2025-07-31",
+      "glv_percent_diff": 26.776456224120338,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ALB",
+      "latest_close": 162.2899932861328,
+      "green_line_value": 206.0,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 26.933272858544182,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ABT",
+      "latest_close": 109.55999755859375,
+      "green_line_value": 139.14999389648438,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 27.008029387793304,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WY",
+      "latest_close": 24.5,
+      "green_line_value": 31.1200008392334,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 27.02041158870775,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SOLV",
+      "latest_close": 69.41000366210938,
+      "green_line_value": 88.19999694824219,
+      "green_line_date": "2025-12-02",
+      "glv_percent_diff": 27.07101612845785,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NXPI",
+      "latest_close": 201.74000549316406,
+      "green_line_value": 256.3599853515625,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 27.074441544143426,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CBRE",
+      "latest_close": 136.8300018310547,
+      "green_line_value": 174.27000427246094,
+      "green_line_date": "2026-02-10",
+      "glv_percent_diff": 27.362421939914743,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VRSN",
+      "latest_close": 243.77999877929688,
+      "green_line_value": 310.6000061035156,
+      "green_line_date": "2025-07-28",
+      "glv_percent_diff": 27.40996294150998,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BBY",
+      "latest_close": 66.68000030517578,
+      "green_line_value": 84.98999786376953,
+      "green_line_date": "2025-10-27",
+      "glv_percent_diff": 27.459504311328725,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TSCO",
+      "latest_close": 50.15999984741211,
+      "green_line_value": 63.9900016784668,
+      "green_line_date": "2025-07-24",
+      "glv_percent_diff": 27.571774069230216,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "Q",
+      "latest_close": 110.13999938964844,
+      "green_line_value": 140.60000610351562,
+      "green_line_date": "2026-02-26",
+      "glv_percent_diff": 27.655717162397213,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BLK",
+      "latest_close": 955.4500122070312,
+      "green_line_value": 1219.93994140625,
+      "green_line_date": "2025-10-15",
+      "glv_percent_diff": 27.68223620493375,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FOXA",
+      "latest_close": 59.779998779296875,
+      "green_line_value": 76.38999938964844,
+      "green_line_date": "2026-01-09",
+      "glv_percent_diff": 27.785214034002237,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KDP",
+      "latest_close": 28.25,
+      "green_line_value": 36.119998931884766,
+      "green_line_date": "2025-04-04",
+      "glv_percent_diff": 27.858403298707135,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UHS",
+      "latest_close": 192.64999389648438,
+      "green_line_value": 246.3300018310547,
+      "green_line_date": "2025-11-26",
+      "glv_percent_diff": 27.864007077733888,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DECK",
+      "latest_close": 104.25,
+      "green_line_value": 133.42999267578125,
+      "green_line_date": "2025-05-12",
+      "glv_percent_diff": 27.990400648231418,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SPGI",
+      "latest_close": 452.3599853515625,
+      "green_line_value": 579.0499877929688,
+      "green_line_date": "2025-08-14",
+      "glv_percent_diff": 28.00645648242871,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CCI",
+      "latest_close": 90.43000030517578,
+      "green_line_value": 115.76000213623047,
+      "green_line_date": "2025-07-24",
+      "glv_percent_diff": 28.010617876338678,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TMO",
+      "latest_close": 501.9700012207031,
+      "green_line_value": 643.989990234375,
+      "green_line_date": "2026-01-22",
+      "glv_percent_diff": 28.292525184434158,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BKNG",
+      "latest_close": 4550.43017578125,
+      "green_line_value": 5839.41015625,
+      "green_line_date": "2025-07-08",
+      "glv_percent_diff": 28.326552230799777,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NWSA",
+      "latest_close": 24.6200008392334,
+      "green_line_value": 31.610000610351562,
+      "green_line_date": "2025-09-30",
+      "glv_percent_diff": 28.39154968662387,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NWS",
+      "latest_close": 27.700000762939453,
+      "green_line_value": 35.58000183105469,
+      "green_line_date": "2025-08-06",
+      "glv_percent_diff": 28.447656502082452,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MTCH",
+      "latest_close": 30.469999313354492,
+      "green_line_value": 39.20000076293945,
+      "green_line_date": "2025-08-15",
+      "glv_percent_diff": 28.651137664314767,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MCHP",
+      "latest_close": 64.7699966430664,
+      "green_line_value": 83.3499984741211,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 28.686124431108283,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AXP",
+      "latest_close": 301.0,
+      "green_line_value": 387.489990234375,
+      "green_line_date": "2025-12-12",
+      "glv_percent_diff": 28.7342160247093,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LRCX",
+      "latest_close": 199.3300018310547,
+      "green_line_value": 256.67999267578125,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 28.771379279539893,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CI",
+      "latest_close": 271.6300048828125,
+      "green_line_value": 350.0,
+      "green_line_date": "2025-05-02",
+      "glv_percent_diff": 28.85174454530461,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MAA",
+      "latest_close": 132.7899932861328,
+      "green_line_value": 171.55999755859375,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 29.19648033185771,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CEG",
+      "latest_close": 319.05999755859375,
+      "green_line_value": 412.70001220703125,
+      "green_line_date": "2025-10-15",
+      "glv_percent_diff": 29.348716656728797,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DAL",
+      "latest_close": 59.0099983215332,
+      "green_line_value": 76.38999938964844,
+      "green_line_date": "2026-02-11",
+      "glv_percent_diff": 29.45263779438736,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UAL",
+      "latest_close": 92.06999969482422,
+      "green_line_value": 119.20999908447266,
+      "green_line_date": "2026-01-07",
+      "glv_percent_diff": 29.477570847840607,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ON",
+      "latest_close": 56.869998931884766,
+      "green_line_value": 73.76000213623047,
+      "green_line_date": "2026-02-18",
+      "glv_percent_diff": 29.699320417739877,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "STX",
+      "latest_close": 352.79998779296875,
+      "green_line_value": 459.8399963378906,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 30.34013952623361,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FTNT",
+      "latest_close": 83.66999816894531,
+      "green_line_value": 109.33000183105469,
+      "green_line_date": "2025-05-05",
+      "glv_percent_diff": 30.668105920472293,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TROW",
+      "latest_close": 90.4000015258789,
+      "green_line_value": 118.22000122070312,
+      "green_line_date": "2025-09-04",
+      "glv_percent_diff": 30.774335426156114,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WST",
+      "latest_close": 245.86000061035156,
+      "green_line_value": 322.3399963378906,
+      "green_line_date": "2025-10-23",
+      "glv_percent_diff": 31.107132326395586,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EL",
+      "latest_close": 92.72000122070312,
+      "green_line_value": 121.63999938964844,
+      "green_line_date": "2026-02-03",
+      "glv_percent_diff": 31.190679236626096,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CRL",
+      "latest_close": 174.4600067138672,
+      "green_line_value": 228.8800048828125,
+      "green_line_date": "2026-01-13",
+      "glv_percent_diff": 31.193394517174273,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GPC",
+      "latest_close": 115.5199966430664,
+      "green_line_value": 151.57000732421875,
+      "green_line_date": "2026-02-12",
+      "glv_percent_diff": 31.20672760451997,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HRL",
+      "latest_close": 24.420000076293945,
+      "green_line_value": 32.06999969482422,
+      "green_line_date": "2025-04-04",
+      "glv_percent_diff": 31.326779666788852,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CTSH",
+      "latest_close": 66.26000213623047,
+      "green_line_value": 87.02999877929688,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 31.346205815634175,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LVS",
+      "latest_close": 53.599998474121094,
+      "green_line_value": 70.44999694824219,
+      "green_line_date": "2025-12-01",
+      "glv_percent_diff": 31.43656521232278,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GLW",
+      "latest_close": 123.29000091552734,
+      "green_line_value": 162.10000610351562,
+      "green_line_date": "2026-02-25",
+      "glv_percent_diff": 31.478631600123936,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RCL",
+      "latest_close": 278.0799865722656,
+      "green_line_value": 366.5,
+      "green_line_date": "2025-08-29",
+      "glv_percent_diff": 31.796611657544204,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "RVTY",
+      "latest_close": 91.33999633789062,
+      "green_line_value": 120.38999938964844,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 31.80425248134916,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CCL",
+      "latest_close": 25.790000915527344,
+      "green_line_value": 34.029998779296875,
+      "green_line_date": "2026-02-06",
+      "glv_percent_diff": 31.950358942439934,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PLTR",
+      "latest_close": 157.16000366210938,
+      "green_line_value": 207.52000427246094,
+      "green_line_date": "2025-11-03",
+      "glv_percent_diff": 32.04377668419026,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DXCM",
+      "latest_close": 68.0999984741211,
+      "green_line_value": 89.9800033569336,
+      "green_line_date": "2025-07-30",
+      "glv_percent_diff": 32.129229622710184,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CRWD",
+      "latest_close": 428.989990234375,
+      "green_line_value": 566.9000244140625,
+      "green_line_date": "2025-11-12",
+      "glv_percent_diff": 32.14761120751128,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WYNN",
+      "latest_close": 101.61000061035156,
+      "green_line_value": 134.72000122070312,
+      "green_line_date": "2025-12-01",
+      "glv_percent_diff": 32.58537586011831,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LUV",
+      "latest_close": 41.560001373291016,
+      "green_line_value": 55.11000061035156,
+      "green_line_date": "2026-02-17",
+      "glv_percent_diff": 32.60346195697819,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GPN",
+      "latest_close": 76.4000015258789,
+      "green_line_value": 101.31999969482422,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 32.61779799900159,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MKC",
+      "latest_close": 64.8499984741211,
+      "green_line_value": 86.23999786376953,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 32.98380862442778,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SYF",
+      "latest_close": 66.66999816894531,
+      "green_line_value": 88.7699966430664,
+      "green_line_date": "2026-01-09",
+      "glv_percent_diff": 33.14834120456779,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LII",
+      "latest_close": 517.469970703125,
+      "green_line_value": 689.4400024414062,
+      "green_line_date": "2025-07-23",
+      "glv_percent_diff": 33.232852430956086,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TECH",
+      "latest_close": 53.88999938964844,
+      "green_line_value": 72.16000366210938,
+      "green_line_date": "2026-01-22",
+      "glv_percent_diff": 33.90240207716604,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CLX",
+      "latest_close": 114.66000366210938,
+      "green_line_value": 153.89999389648438,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 34.2229103271364,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "STZ",
+      "latest_close": 146.47000122070312,
+      "green_line_value": 196.91000366210938,
+      "green_line_date": "2025-05-16",
+      "glv_percent_diff": 34.43708747254158,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PTC",
+      "latest_close": 162.7100067138672,
+      "green_line_value": 219.69000244140625,
+      "green_line_date": "2025-07-31",
+      "glv_percent_diff": 35.019355526019325,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EFX",
+      "latest_close": 207.8300018310547,
+      "green_line_value": 281.0299987792969,
+      "green_line_date": "2025-05-19",
+      "glv_percent_diff": 35.22109238479754,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NFLX",
+      "latest_close": 99.0199966430664,
+      "green_line_value": 134.11500549316406,
+      "green_line_date": "2025-06-30",
+      "glv_percent_diff": 35.44234502108023,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MRSH",
+      "latest_close": 183.0800018310547,
+      "green_line_value": 248.0,
+      "green_line_date": "2025-04-04",
+      "glv_percent_diff": 35.45990688204885,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PANW",
+      "latest_close": 165.0500030517578,
+      "green_line_value": 223.61000061035156,
+      "green_line_date": "2025-10-28",
+      "glv_percent_diff": 35.480155392805415,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NCLH",
+      "latest_close": 20.049999237060547,
+      "green_line_value": 27.18000030517578,
+      "green_line_date": "2025-09-12",
+      "glv_percent_diff": 35.56110393728143,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UBER",
+      "latest_close": 75.12999725341797,
+      "green_line_value": 101.98999786376953,
+      "green_line_date": "2025-09-22",
+      "glv_percent_diff": 35.75136642125937,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MSFT",
+      "latest_close": 408.9599914550781,
+      "green_line_value": 555.4500122070312,
+      "green_line_date": "2025-07-31",
+      "glv_percent_diff": 35.82013493074033,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KHC",
+      "latest_close": 24.540000915527344,
+      "green_line_value": 33.349998474121094,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 35.900559209104784,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "INVH",
+      "latest_close": 26.209999084472656,
+      "green_line_value": 35.79899978637695,
+      "green_line_date": "2025-05-02",
+      "glv_percent_diff": 36.585276752584925,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KVUE",
+      "latest_close": 18.389999389648438,
+      "green_line_value": 25.170000076293945,
+      "green_line_date": "2025-05-08",
+      "glv_percent_diff": 36.8678679264226,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WAT",
+      "latest_close": 302.5400085449219,
+      "green_line_value": 414.1499938964844,
+      "green_line_date": "2025-11-25",
+      "glv_percent_diff": 36.890983737441914,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SNDK",
+      "latest_close": 527.3300170898438,
+      "green_line_value": 725.0,
+      "green_line_date": "2026-02-03",
+      "glv_percent_diff": 37.48506182163309,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BR",
+      "latest_close": 196.8800048828125,
+      "green_line_value": 271.9100036621094,
+      "green_line_date": "2025-08-07",
+      "glv_percent_diff": 38.109506764770984,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "COF",
+      "latest_close": 187.7100067138672,
+      "green_line_value": 259.6400146484375,
+      "green_line_date": "2026-01-06",
+      "glv_percent_diff": 38.31975140473768,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VST",
+      "latest_close": 158.64999389648438,
+      "green_line_value": 219.82000732421875,
+      "green_line_date": "2025-09-22",
+      "glv_percent_diff": 38.55658101546884,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TAP",
+      "latest_close": 46.63999938964844,
+      "green_line_value": 64.66000366210938,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 38.63637330248423,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AMD",
+      "latest_close": 192.42999267578125,
+      "green_line_value": 267.0799865722656,
+      "green_line_date": "2025-10-29",
+      "glv_percent_diff": 38.79332574847603,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CARR",
+      "latest_close": 58.349998474121094,
+      "green_line_value": 81.08999633789062,
+      "green_line_date": "2025-07-28",
+      "glv_percent_diff": 38.97171972310331,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PGR",
+      "latest_close": 210.60000610351562,
+      "green_line_value": 292.989990234375,
+      "green_line_date": "2025-03-17",
+      "glv_percent_diff": 39.12154878588297,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "A",
+      "latest_close": 115.06999969482422,
+      "green_line_value": 160.27000427246094,
+      "green_line_date": "2025-11-25",
+      "glv_percent_diff": 39.28044207657175,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NKE",
+      "latest_close": 57.0099983215332,
+      "green_line_value": 80.19000244140625,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 40.65954183885276,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IQV",
+      "latest_close": 174.49000549316406,
+      "green_line_value": 247.0500030517578,
+      "green_line_date": "2026-01-09",
+      "glv_percent_diff": 41.58404222265693,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GEN",
+      "latest_close": 22.610000610351562,
+      "green_line_value": 32.220001220703125,
+      "green_line_date": "2025-08-13",
+      "glv_percent_diff": 42.50331866842942,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LEN",
+      "latest_close": 101.16999816894531,
+      "green_line_value": 144.24000549316406,
+      "green_line_date": "2025-09-05",
+      "glv_percent_diff": 42.57191667859427,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IP",
+      "latest_close": 39.529998779296875,
+      "green_line_value": 56.63999938964844,
+      "green_line_date": "2025-03-25",
+      "glv_percent_diff": 43.28358497018881,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KMB",
+      "latest_close": 104.58000183105469,
+      "green_line_value": 150.4499969482422,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 43.86115348447676,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "APO",
+      "latest_close": 108.69999694824219,
+      "green_line_value": 157.27999877929688,
+      "green_line_date": "2025-07-17",
+      "glv_percent_diff": 44.69181526673473,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MOS",
+      "latest_close": 26.309999465942383,
+      "green_line_value": 38.22999954223633,
+      "green_line_date": "2025-07-08",
+      "glv_percent_diff": 45.30596852243984,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LW",
+      "latest_close": 46.029998779296875,
+      "green_line_value": 67.06999969482422,
+      "green_line_date": "2025-10-27",
+      "glv_percent_diff": 45.70932320986852,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ZTS",
+      "latest_close": 121.43000030517578,
+      "green_line_value": 177.0,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 45.76299065730598,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ADP",
+      "latest_close": 226.24000549316406,
+      "green_line_value": 329.92999267578125,
+      "green_line_date": "2025-06-06",
+      "glv_percent_diff": 45.83185319351056,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CRM",
+      "latest_close": 202.11000061035156,
+      "green_line_value": 296.04998779296875,
+      "green_line_date": "2025-05-14",
+      "glv_percent_diff": 46.47963331795953,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "APP",
+      "latest_close": 502.1400146484375,
+      "green_line_value": 745.6099853515625,
+      "green_line_date": "2025-09-29",
+      "glv_percent_diff": 48.48647062584432,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SNPS",
+      "latest_close": 437.4100036621094,
+      "green_line_value": 651.72998046875,
+      "green_line_date": "2025-07-30",
+      "glv_percent_diff": 48.99750234615087,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PODD",
+      "latest_close": 237.00999450683594,
+      "green_line_value": 354.8800048828125,
+      "green_line_date": "2025-11-20",
+      "glv_percent_diff": 49.73208434574134,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BXP",
+      "latest_close": 52.939998626708984,
+      "green_line_value": 79.33000183105469,
+      "green_line_date": "2025-09-17",
+      "glv_percent_diff": 49.84889287668317,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CAG",
+      "latest_close": 19.020000457763672,
+      "green_line_value": 28.520000457763672,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 49.947422562349345,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FICO",
+      "latest_close": 1476.0,
+      "green_line_value": 2217.60009765625,
+      "green_line_date": "2025-05-19",
+      "glv_percent_diff": 50.24390905530149,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "VRSK",
+      "latest_close": 214.83999633789062,
+      "green_line_value": 322.9200134277344,
+      "green_line_date": "2025-06-05",
+      "glv_percent_diff": 50.307214174338554,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FSLR",
+      "latest_close": 189.2100067138672,
+      "green_line_value": 285.989990234375,
+      "green_line_date": "2025-12-22",
+      "glv_percent_diff": 51.14950588573433,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CNC",
+      "latest_close": 43.650001525878906,
+      "green_line_value": 66.02999877929688,
+      "green_line_date": "2025-04-08",
+      "glv_percent_diff": 51.271469578642446,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "QCOM",
+      "latest_close": 135.69000244140625,
+      "green_line_value": 205.9499969482422,
+      "green_line_date": "2025-10-27",
+      "glv_percent_diff": 51.77978719336795,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GIS",
+      "latest_close": 44.290000915527344,
+      "green_line_value": 67.3499984741211,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 52.06592251505079,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "EPAM",
+      "latest_close": 145.8699951171875,
+      "green_line_value": 222.52999877929688,
+      "green_line_date": "2026-01-15",
+      "glv_percent_diff": 52.553647925005464,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CVNA",
+      "latest_close": 317.70001220703125,
+      "green_line_value": 486.8900146484375,
+      "green_line_date": "2026-01-23",
+      "glv_percent_diff": 53.254641466980026,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BSX",
+      "latest_close": 71.3499984741211,
+      "green_line_value": 109.5,
+      "green_line_date": "2025-09-09",
+      "glv_percent_diff": 53.46881897932493,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BF-B",
+      "latest_close": 25.260000228881836,
+      "green_line_value": 38.849998474121094,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 53.80046762509802,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AJG",
+      "latest_close": 228.1300048828125,
+      "green_line_value": 351.2300109863281,
+      "green_line_date": "2025-06-03",
+      "glv_percent_diff": 53.96046266108245,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "AXON",
+      "latest_close": 574.010009765625,
+      "green_line_value": 885.9199829101562,
+      "green_line_date": "2025-08-05",
+      "glv_percent_diff": 54.33876898277222,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CDW",
+      "latest_close": 123.41999816894531,
+      "green_line_value": 192.3000030517578,
+      "green_line_date": "2025-05-14",
+      "glv_percent_diff": 55.809435994744604,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HPQ",
+      "latest_close": 19.459999084472656,
+      "green_line_value": 30.610000610351562,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 57.297030063971654,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ELV",
+      "latest_close": 289.6400146484375,
+      "green_line_value": 458.75,
+      "green_line_date": "2025-04-08",
+      "glv_percent_diff": 58.38626460395216,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DASH",
+      "latest_close": 179.1699981689453,
+      "green_line_value": 285.5,
+      "green_line_date": "2025-10-16",
+      "glv_percent_diff": 59.34587426338679,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ACN",
+      "latest_close": 215.0,
+      "green_line_value": 342.8900146484375,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 59.483727743459305,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ADBE",
+      "latest_close": 283.6199951171875,
+      "green_line_value": 452.510009765625,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 59.54799293281656,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PAYX",
+      "latest_close": 100.8499984741211,
+      "green_line_value": 161.24000549316406,
+      "green_line_date": "2025-06-06",
+      "glv_percent_diff": 59.881019268968586,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "DDOG",
+      "latest_close": 125.75,
+      "green_line_value": 201.69000244140625,
+      "green_line_date": "2025-11-11",
+      "glv_percent_diff": 60.38966396930915,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ZBRA",
+      "latest_close": 219.64999389648438,
+      "green_line_value": 352.6600036621094,
+      "green_line_date": "2025-07-31",
+      "glv_percent_diff": 60.55543522041222,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FIS",
+      "latest_close": 51.4900016784668,
+      "green_line_value": 82.73999786376953,
+      "green_line_date": "2025-07-01",
+      "glv_percent_diff": 60.69138700061751,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ROP",
+      "latest_close": 367.5,
+      "green_line_value": 594.25,
+      "green_line_date": "2025-03-27",
+      "glv_percent_diff": 61.70068027210884,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BLDR",
+      "latest_close": 93.12000274658203,
+      "green_line_value": 151.02999877929688,
+      "green_line_date": "2025-09-05",
+      "glv_percent_diff": 62.18856778850388,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CMG",
+      "latest_close": 35.369998931884766,
+      "green_line_value": 58.41999816894531,
+      "green_line_date": "2025-07-02",
+      "glv_percent_diff": 65.1682214677191,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SWKS",
+      "latest_close": 54.810001373291016,
+      "green_line_value": 90.9000015258789,
+      "green_line_date": "2025-10-28",
+      "glv_percent_diff": 65.84564723286907,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TYL",
+      "latest_close": 374.5899963378906,
+      "green_line_value": 621.3400268554688,
+      "green_line_date": "2025-08-06",
+      "glv_percent_diff": 65.87202886619608,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "KKR",
+      "latest_close": 91.33000183105469,
+      "green_line_value": 153.8699951171875,
+      "green_line_date": "2025-07-29",
+      "glv_percent_diff": 68.47694298946955,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "INTU",
+      "latest_close": 481.1700134277344,
+      "green_line_value": 813.7000122070312,
+      "green_line_date": "2025-07-30",
+      "glv_percent_diff": 69.10862886289124,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CPRT",
+      "latest_close": 37.7400016784668,
+      "green_line_value": 63.849998474121094,
+      "green_line_date": "2025-05-16",
+      "glv_percent_diff": 69.18387820462605,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PYPL",
+      "latest_close": 46.970001220703125,
+      "green_line_value": 79.5,
+      "green_line_date": "2025-07-28",
+      "glv_percent_diff": 69.25696813684246,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CPB",
+      "latest_close": 25.799999237060547,
+      "green_line_value": 43.849998474121094,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 69.96123942179241,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "NOW",
+      "latest_close": 124.33999633789062,
+      "green_line_value": 211.47799682617188,
+      "green_line_date": "2025-07-03",
+      "glv_percent_diff": 70.08042709884441,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BRO",
+      "latest_close": 73.5,
+      "green_line_value": 125.68000030517578,
+      "green_line_date": "2025-04-01",
+      "glv_percent_diff": 70.9931976941167,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BX",
+      "latest_close": 110.4000015258789,
+      "green_line_value": 190.08999633789062,
+      "green_line_date": "2025-09-18",
+      "glv_percent_diff": 72.18296531756076,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PSKY",
+      "latest_close": 11.989999771118164,
+      "green_line_value": 20.860000610351562,
+      "green_line_date": "2025-09-23",
+      "glv_percent_diff": 73.97832367436483,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "POOL",
+      "latest_close": 213.66000366210938,
+      "green_line_value": 374.739990234375,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 75.39080024869983,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ERIE",
+      "latest_close": 259.8500061035156,
+      "green_line_value": 456.92999267578125,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 75.84374906412566,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HUM",
+      "latest_close": 179.14999389648438,
+      "green_line_value": 315.3500061035156,
+      "green_line_date": "2025-09-05",
+      "glv_percent_diff": 76.02568621114759,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ARES",
+      "latest_close": 110.01000213623047,
+      "green_line_value": 195.25999450683594,
+      "green_line_date": "2025-08-13",
+      "glv_percent_diff": 77.49294674591177,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "WDAY",
+      "latest_close": 151.0399932861328,
+      "green_line_value": 276.0,
+      "green_line_date": "2025-05-15",
+      "glv_percent_diff": 82.73305897011049,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CHTR",
+      "latest_close": 232.24000549316406,
+      "green_line_value": 437.05999755859375,
+      "green_line_date": "2025-05-16",
+      "glv_percent_diff": 88.19324286119108,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "PAYC",
+      "latest_close": 138.00999450683594,
+      "green_line_value": 267.760009765625,
+      "green_line_date": "2025-06-05",
+      "glv_percent_diff": 94.01494125294111,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "SMCI",
+      "latest_close": 31.309999465942383,
+      "green_line_value": 62.36000061035156,
+      "green_line_date": "2025-07-31",
+      "glv_percent_diff": 99.16959972542952,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "HOOD",
+      "latest_close": 77.08999633789062,
+      "green_line_value": 153.86000061035156,
+      "green_line_date": "2025-10-06",
+      "glv_percent_diff": 99.58491103822715,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "CSGP",
+      "latest_close": 48.380001068115234,
+      "green_line_value": 97.43000030517578,
+      "green_line_date": "2025-08-05",
+      "glv_percent_diff": 101.38486596559187,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "LULU",
+      "latest_close": 170.1300048828125,
+      "green_line_value": 348.5,
+      "green_line_date": "2025-03-27",
+      "glv_percent_diff": 104.84334920230609,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "GDDY",
+      "latest_close": 93.94999694824219,
+      "green_line_value": 193.5500030517578,
+      "green_line_date": "2025-05-01",
+      "glv_percent_diff": 106.01384708760138,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ARE",
+      "latest_close": 50.72999954223633,
+      "green_line_value": 105.13999938964844,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 107.25409094891066,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FDS",
+      "latest_close": 225.8699951171875,
+      "green_line_value": 474.7900085449219,
+      "green_line_date": "2025-05-16",
+      "glv_percent_diff": 110.20499349574426,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "UNH",
+      "latest_close": 286.4800109863281,
+      "green_line_value": 606.3599853515625,
+      "green_line_date": "2025-04-11",
+      "glv_percent_diff": 111.65874130760913,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "BAX",
+      "latest_close": 17.690000534057617,
+      "green_line_value": 37.7400016784668,
+      "green_line_date": "2025-03-10",
+      "glv_percent_diff": 113.34087359583727,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "COIN",
+      "latest_close": 197.22000122070312,
+      "green_line_value": 444.6499938964844,
+      "green_line_date": "2025-07-18",
+      "glv_percent_diff": 125.45887391963333,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "ORCL",
+      "latest_close": 152.9600067138672,
+      "green_line_value": 345.7200012207031,
+      "green_line_date": "2025-09-10",
+      "glv_percent_diff": 126.01986535436032,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "MOH",
+      "latest_close": 144.47000122070312,
+      "green_line_value": 359.9700012207031,
+      "green_line_date": "2025-04-04",
+      "glv_percent_diff": 149.1659155389541,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "IT",
+      "latest_close": 169.0,
+      "green_line_value": 485.3299865722656,
+      "green_line_date": "2025-03-07",
+      "glv_percent_diff": 187.17750684749447,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "TTD",
+      "latest_close": 29.280000686645508,
+      "green_line_value": 91.44999694824219,
+      "green_line_date": "2025-08-07",
+      "glv_percent_diff": 212.3292172255726,
+      "is_within_5pct": false
+    },
+    {
+      "ticker": "FISV",
+      "latest_close": 63.099998474121094,
+      "green_line_value": 227.0,
+      "green_line_date": "2025-04-02",
+      "glv_percent_diff": 259.74644293073703,
+      "is_within_5pct": false
+    }
+  ],
+  "skipped_tickers": {}
+}
