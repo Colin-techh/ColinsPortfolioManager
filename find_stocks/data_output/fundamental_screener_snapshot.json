@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T04:59:49+00:00",
+    "source": "financialmodelingprep",
+    "source_mode": "yfinance_fallback",
+    "api_key_mode": "demo",
+    "max_companies_processed": 100
+  },
+  "screen_params": {
+    "marketCapMoreThan": 1000000000,
+    "betaMoreThan": 1,
+    "volumeMoreThan": 10000,
+    "sector": "Technology",
+    "exchange": "NASDAQ",
+    "dividendMoreThan": 0,
+    "limit": 1000
+  },
+  "criteria": {
+    "roe": 1.2,
+    "roa": 1.1,
+    "revenue_growth": 1.25,
+    "net_income_growth": 1.1,
+    "debt_ratio": -1.1
+  },
+  "summary": {
+    "universe_count": 13,
+    "metrics_count": 13,
+    "skipped_count": 0,
+    "ranked_count": 13
+  },
+  "top_25": [
+    {
+      "ticker": "FIGS",
+      "rank": 1,
+      "ranking_score": 6.43446620064495,
+      "roe": 0.48011436016007913,
+      "roa": 0.6272313041714908,
+      "debt_ratio": 0.24229708529548247,
+      "revenue_growth": 0.51168893129771,
+      "net_income_growth": 4.359354694151916
+    },
+    {
+      "ticker": "NGD",
+      "rank": 2,
+      "ranking_score": 6.30737191929261,
+      "roe": 1.272711285804296,
+      "roa": 1.8385503442225275,
+      "debt_ratio": 0.5663314565097604,
+      "revenue_growth": 1.2947280534351144,
+      "net_income_growth": 1.6020613936813803
+    },
+    {
+      "ticker": "RSI",
+      "rank": 3,
+      "ranking_score": 5.733138455748604,
+      "roe": 1.6845967649569669,
+      "roa": 1.5090245594429539,
+      "debt_ratio": 0.42420538478733366,
+      "revenue_growth": 1.376908396946565,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "AG",
+      "rank": 4,
+      "ranking_score": 5.609786524205346,
+      "roe": 0.532527843645268,
+      "roa": 0.9847073255483562,
+      "debt_ratio": 0.1718832487551068,
+      "revenue_growth": 2.6235687022900764,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "FNV",
+      "rank": 5,
+      "ranking_score": 4.158305535727169,
+      "roe": 0.8088119902518351,
+      "roa": 1.4439507420049695,
+      "debt_ratio": 0.42420538478733366,
+      "revenue_growth": 1.1985925572519085,
+      "net_income_growth": 0.5161550526551647
+    },
+    {
+      "ticker": "KNSA",
+      "rank": 6,
+      "ranking_score": 3.960402662064973,
+      "roe": 0.6697278445329681,
+      "roa": 1.0292843238373721,
+      "debt_ratio": 0.029554026224798937,
+      "revenue_growth": 1.0078721374045803,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "MAMA",
+      "rank": 7,
+      "ranking_score": 2.302016219858473,
+      "roe": 0.7320758527599209,
+      "roa": 0.9818406375554936,
+      "debt_ratio": 0.5687339356290506,
+      "revenue_growth": 0.7752862595419847,
+      "net_income_growth": 0.0
+    },
+    {
+      "ticker": "BW",
+      "rank": 8,
+      "ranking_score": 0.853879239954241,
+      "roe": 0.601127844089118,
+      "roa": 0.16884790844617628,
+      "debt_ratio": 0.42420538478733366,
+      "revenue_growth": -0.30701335877862596,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "LASR",
+      "rank": 9,
+      "ranking_score": 0.3286094553561585,
+      "roe": -0.6046392334584871,
+      "roa": -0.7406088429560926,
+      "debt_ratio": 0.282079313064907,
+      "revenue_growth": 1.10555820610687,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "KRMN",
+      "rank": 10,
+      "ranking_score": 0.09549469586383941,
+      "roe": 0.22980857410444983,
+      "roa": 0.6914451438784964,
+      "debt_ratio": 2.3148062967238365,
+      "revenue_growth": 0.6465887404580152,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "AAOI",
+      "rank": 11,
+      "ranking_score": -0.37388924907105736,
+      "roe": -0.4532795929785483,
+      "roa": -0.570327576180045,
+      "debt_ratio": 0.5971220528694882,
+      "revenue_growth": 0.5256440839694657,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "LITE",
+      "rank": 12,
+      "ranking_score": -3.508007752962227,
+      "roe": 1.6714648464367128,
+      "roa": 0.041853643262452216,
+      "debt_ratio": 6.93320143251894,
+      "revenue_growth": 1.015625,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "UMAC",
+      "rank": 13,
+      "ranking_score": -4.983166956235127,
+      "roe": -3.2591139668213485,
+      "roa": -2.3723276484935725,
+      "debt_ratio": 0.021374998046626844,
+      "revenue_growth": 0.610925572519084,
+      "net_income_growth": 0.7247143177235045
+    }
+  ],
+  "ranked": [
+    {
+      "ticker": "FIGS",
+      "rank": 1,
+      "ranking_score": 6.43446620064495,
+      "roe": 0.48011436016007913,
+      "roa": 0.6272313041714908,
+      "debt_ratio": 0.24229708529548247,
+      "revenue_growth": 0.51168893129771,
+      "net_income_growth": 4.359354694151916
+    },
+    {
+      "ticker": "NGD",
+      "rank": 2,
+      "ranking_score": 6.30737191929261,
+      "roe": 1.272711285804296,
+      "roa": 1.8385503442225275,
+      "debt_ratio": 0.5663314565097604,
+      "revenue_growth": 1.2947280534351144,
+      "net_income_growth": 1.6020613936813803
+    },
+    {
+      "ticker": "RSI",
+      "rank": 3,
+      "ranking_score": 5.733138455748604,
+      "roe": 1.6845967649569669,
+      "roa": 1.5090245594429539,
+      "debt_ratio": 0.42420538478733366,
+      "revenue_growth": 1.376908396946565,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "AG",
+      "rank": 4,
+      "ranking_score": 5.609786524205346,
+      "roe": 0.532527843645268,
+      "roa": 0.9847073255483562,
+      "debt_ratio": 0.1718832487551068,
+      "revenue_growth": 2.6235687022900764,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "FNV",
+      "rank": 5,
+      "ranking_score": 4.158305535727169,
+      "roe": 0.8088119902518351,
+      "roa": 1.4439507420049695,
+      "debt_ratio": 0.42420538478733366,
+      "revenue_growth": 1.1985925572519085,
+      "net_income_growth": 0.5161550526551647
+    },
+    {
+      "ticker": "KNSA",
+      "rank": 6,
+      "ranking_score": 3.960402662064973,
+      "roe": 0.6697278445329681,
+      "roa": 1.0292843238373721,
+      "debt_ratio": 0.029554026224798937,
+      "revenue_growth": 1.0078721374045803,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "MAMA",
+      "rank": 7,
+      "ranking_score": 2.302016219858473,
+      "roe": 0.7320758527599209,
+      "roa": 0.9818406375554936,
+      "debt_ratio": 0.5687339356290506,
+      "revenue_growth": 0.7752862595419847,
+      "net_income_growth": 0.0
+    },
+    {
+      "ticker": "BW",
+      "rank": 8,
+      "ranking_score": 0.853879239954241,
+      "roe": 0.601127844089118,
+      "roa": 0.16884790844617628,
+      "debt_ratio": 0.42420538478733366,
+      "revenue_growth": -0.30701335877862596,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "LASR",
+      "rank": 9,
+      "ranking_score": 0.3286094553561585,
+      "roe": -0.6046392334584871,
+      "roa": -0.7406088429560926,
+      "debt_ratio": 0.282079313064907,
+      "revenue_growth": 1.10555820610687,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "KRMN",
+      "rank": 10,
+      "ranking_score": 0.09549469586383941,
+      "roe": 0.22980857410444983,
+      "roa": 0.6914451438784964,
+      "debt_ratio": 2.3148062967238365,
+      "revenue_growth": 0.6465887404580152,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "AAOI",
+      "rank": 11,
+      "ranking_score": -0.37388924907105736,
+      "roe": -0.4532795929785483,
+      "roa": -0.570327576180045,
+      "debt_ratio": 0.5971220528694882,
+      "revenue_growth": 0.5256440839694657,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "LITE",
+      "rank": 12,
+      "ranking_score": -3.508007752962227,
+      "roe": 1.6714648464367128,
+      "roa": 0.041853643262452216,
+      "debt_ratio": 6.93320143251894,
+      "revenue_growth": 1.015625,
+      "net_income_growth": 0.7247143177235045
+    },
+    {
+      "ticker": "UMAC",
+      "rank": 13,
+      "ranking_score": -4.983166956235127,
+      "roe": -3.2591139668213485,
+      "roa": -2.3723276484935725,
+      "debt_ratio": 0.021374998046626844,
+      "revenue_growth": 0.610925572519084,
+      "net_income_growth": 0.7247143177235045
+    }
+  ],
+  "raw_metrics": {
+    "FNV": {
+      "roe": 0.14166,
+      "roa": 0.10074,
+      "debt_ratio": null,
+      "revenue_growth": 0.773,
+      "net_income_growth": 0.886
+    },
+    "LITE": {
+      "roe": 0.29275,
+      "roa": 0.0029199999,
+      "debt_ratio": 392.476,
+      "revenue_growth": 0.655,
+      "net_income_growth": null
+    },
+    "KRMN": {
+      "roe": 0.04025,
+      "roa": 0.04824,
+      "debt_ratio": 131.037,
+      "revenue_growth": 0.417,
+      "net_income_growth": 1.244
+    },
+    "AG": {
+      "roe": 0.09327,
+      "roa": 0.0687,
+      "debt_ratio": 9.73,
+      "revenue_growth": 1.692,
+      "net_income_growth": null
+    },
+    "NGD": {
+      "roe": 0.22291,
+      "roa": 0.12827,
+      "debt_ratio": 32.059,
+      "revenue_growth": 0.835,
+      "net_income_growth": 2.75
+    },
+    "AAOI": {
+      "roe": -0.079390004,
+      "roa": -0.03979,
+      "debt_ratio": 33.802,
+      "revenue_growth": 0.339,
+      "net_income_growth": null
+    },
+    "RSI": {
+      "roe": 0.29505,
+      "roa": 0.10528,
+      "debt_ratio": null,
+      "revenue_growth": 0.888,
+      "net_income_growth": null
+    },
+    "KNSA": {
+      "roe": 0.1173,
+      "roa": 0.07181,
+      "debt_ratio": 1.673,
+      "revenue_growth": 0.65,
+      "net_income_growth": null
+    },
+    "LASR": {
+      "roe": -0.105900005,
+      "roa": -0.05167,
+      "debt_ratio": 15.968,
+      "revenue_growth": 0.713,
+      "net_income_growth": null
+    },
+    "FIGS": {
+      "roe": 0.08409,
+      "roa": 0.043759998,
+      "debt_ratio": 13.716,
+      "revenue_growth": 0.33,
+      "net_income_growth": 7.483
+    },
+    "BW": {
+      "roe": null,
+      "roa": 0.011779999,
+      "debt_ratio": null,
+      "revenue_growth": -0.198,
+      "net_income_growth": null
+    },
+    "MAMA": {
+      "roe": 0.12821999,
+      "roa": 0.0685,
+      "debt_ratio": 32.195,
+      "revenue_growth": 0.5,
+      "net_income_growth": 0.0
+    },
+    "UMAC": {
+      "roe": -0.57082003,
+      "roa": -0.16551,
+      "debt_ratio": 1.21,
+      "revenue_growth": 0.394,
+      "net_income_growth": null
+    }
+  },
+  "skipped_tickers": {}
+}
