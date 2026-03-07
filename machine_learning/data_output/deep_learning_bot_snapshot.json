@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-03-07T06:38:59+00:00",
+    "generated_at_utc": "2026-03-07T06:47:16+00:00",
     "symbol": "AAPL",
     "source": "yfinance",
     "model_type": "sklearn_mlp_regressor"
@@ -10,25 +10,62 @@
     "sequence_len": 20,
     "test_size": 0.25,
     "threshold_pct": 0.2,
-    "submit_order": false,
+    "submit_order": true,
     "qty": 1.0
   },
   "metrics": {
-    "train_r2": 0.8701237246217002,
-    "test_r2": 0.1191275570640925,
+    "train_r2": 0.8701237569523883,
+    "test_r2": 0.11912752615408417,
     "train_samples": 360,
     "test_samples": 121
   },
   "signal": {
     "action": "sell",
     "current_price": 257.4599914550781,
-    "predicted_next_close": 256.25438826098906,
-    "expected_return_pct": -0.46826817140612687,
+    "predicted_next_close": 256.25438721269495,
+    "expected_return_pct": -0.46826857857389825,
     "threshold_pct": 0.2
   },
   "alpaca_order": {
-    "submitted": false,
-    "result": null,
+    "submitted": true,
+    "result": {
+      "id": "ae9b465c-b8b7-4f99-94b2-8e1f459f6648",
+      "client_order_id": "3793aa95-eafe-4d95-9e85-bd5452ea58d5",
+      "created_at": "2026-03-07T06:47:16.902164805Z",
+      "updated_at": "2026-03-07T06:47:16.903190705Z",
+      "submitted_at": "2026-03-07T06:47:16.902164805Z",
+      "filled_at": null,
+      "expired_at": null,
+      "canceled_at": null,
+      "failed_at": null,
+      "replaced_at": null,
+      "replaced_by": null,
+      "replaces": null,
+      "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+      "symbol": "AAPL",
+      "asset_class": "us_equity",
+      "notional": null,
+      "qty": "1",
+      "filled_qty": "0",
+      "filled_avg_price": null,
+      "order_class": "",
+      "order_type": "market",
+      "type": "market",
+      "side": "sell",
+      "position_intent": "sell_to_open",
+      "time_in_force": "gtc",
+      "limit_price": null,
+      "stop_price": null,
+      "status": "accepted",
+      "extended_hours": false,
+      "legs": null,
+      "trail_percent": null,
+      "trail_price": null,
+      "hwm": null,
+      "subtag": null,
+      "source": null,
+      "expires_at": "2026-06-05T20:00:00Z"
+    },
     "error": null
   }
 }

@@ -28,7 +28,7 @@ import yfinance as yf
 from sklearn.model_selection import train_test_split
 from sklearn.neural_network import MLPRegressor
 from sklearn.preprocessing import MinMaxScaler
-
+from dotenv import load_dotenv
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = SCRIPT_DIR / "data_output"
@@ -40,7 +40,7 @@ DEFAULT_TEST_SIZE = 0.25
 DEFAULT_HIDDEN = (64, 32)
 DEFAULT_MAX_ITER = 400
 DEFAULT_THRESHOLD = 0.002  # 0.2%
-
+load_dotenv(dotenv_path=os.path.join(os.path.dirname(__file__), ".env"))
 
 def fetch_price_history(symbol: str, lookback_days: int) -> pd.DataFrame:
     end_date = dt.date.today()
@@ -144,9 +144,9 @@ def submit_alpaca_order(
     order_type: str = "market",
     time_in_force: str = "gtc",
 ) -> Dict[str, object]:
-    api_key = os.getenv("APCA_API_KEY_ID")
-    secret_key = os.getenv("APCA_API_SECRET_KEY")
-    base_url = os.getenv("APCA_API_BASE_URL", "https://paper-api.alpaca.markets")
+    api_key = os.getenv("API_KEY")
+    secret_key = os.getenv("SECRET_KEY")
+    base_url = os.getenv("https://paper-api.alpaca.markets", "https://paper-api.alpaca.markets")
 
     if not api_key or not secret_key:
         raise RuntimeError("Missing APCA_API_KEY_ID or APCA_API_SECRET_KEY environment variables.")
