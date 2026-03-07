@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T04:39:07+00:00",
+    "source": "finviz",
+    "screener_url_base": "https://finviz.com/screener.ashx",
+    "filters": [
+      "fa_epsqoq_o15",
+      "fa_epsyoy_pos",
+      "fa_epsyoy1_o25",
+      "fa_grossmargin_pos",
+      "fa_salesqoq_o25",
+      "ind_stocksonly",
+      "sh_avgvol_o300",
+      "sh_insttrans_pos",
+      "sh_price_o10",
+      "ta_perf_52w50o",
+      "ta_sma200_pa",
+      "ta_sma50_pa"
+    ],
+    "sort": "-marketcap",
+    "view_code": "151"
+  },
+  "summary": {
+    "row_count": 13,
+    "column_count": 9,
+    "columns": [
+      "Company",
+      "Sector",
+      "Industry",
+      "Country",
+      "Market Cap",
+      "P/E",
+      "Volume",
+      "Price",
+      "Change"
+    ]
+  },
+  "tickers": [
+    "FNV",
+    "LITE",
+    "KRMN",
+    "AG",
+    "NGD",
+    "AAOI",
+    "RSI",
+    "KNSA",
+    "LASR",
+    "FIGS",
+    "BW",
+    "MAMA",
+    "UMAC"
+  ],
+  "rows": [
+    {
+      "ticker": "FNV",
+      "Company": "Franco-Nevada Corporation",
+      "Sector": "Basic Materials",
+      "Industry": "Gold",
+      "Country": "Canada",
+      "Market Cap": "50.07B",
+      "P/E": "54.47",
+      "Volume": "1132075",
+      "Price": "259.75",
+      "Change": "1.72%"
+    },
+    {
+      "ticker": "LITE",
+      "Company": "Lumentum Holdings Inc",
+      "Sector": "Technology",
+      "Industry": "Communication Equipment",
+      "Country": "USA",
+      "Market Cap": "39.87B",
+      "P/E": "170.76",
+      "Volume": "8445979",
+      "Price": "558.44",
+      "Change": "-14.19%"
+    },
+    {
+      "ticker": "KRMN",
+      "Company": "Karman Holdings Inc",
+      "Sector": "Industrials",
+      "Industry": "Aerospace & Defense",
+      "Country": "USA",
+      "Market Cap": "13.30B",
+      "P/E": "1174.53",
+      "Volume": "4072941",
+      "Price": "100.54",
+      "Change": "3.50%"
+    },
+    {
+      "ticker": "AG",
+      "Company": "First Majestic Silver Corporation",
+      "Sector": "Basic Materials",
+      "Industry": "Silver",
+      "Country": "Canada",
+      "Market Cap": "12.74B",
+      "P/E": "76.76",
+      "Volume": "19191693",
+      "Price": "25.83",
+      "Change": "-1.67%"
+    },
+    {
+      "ticker": "NGD",
+      "Company": "New Gold Inc",
+      "Sector": "Basic Materials",
+      "Industry": "Gold",
+      "Country": "Canada",
+      "Market Cap": "8.88B",
+      "P/E": "35.88",
+      "Volume": "10912292",
+      "Price": "11.21",
+      "Change": "0.36%"
+    },
+    {
+      "ticker": "AAOI",
+      "Company": "Applied Optoelectronics Inc",
+      "Sector": "Technology",
+      "Industry": "Communication Equipment",
+      "Country": "USA",
+      "Market Cap": "7.19B",
+      "P/E": "-",
+      "Volume": "15011189",
+      "Price": "95.58",
+      "Change": "-5.50%"
+    },
+    {
+      "ticker": "RSI",
+      "Company": "Rush Street Interactive Inc",
+      "Sector": "Consumer Cyclical",
+      "Industry": "Gambling",
+      "Country": "USA",
+      "Market Cap": "4.85B",
+      "P/E": "73.80",
+      "Volume": "1715761",
+      "Price": "20.87",
+      "Change": "-0.05%"
+    },
+    {
+      "ticker": "KNSA",
+      "Company": "Kiniksa Pharmaceuticals International Plc",
+      "Sector": "Healthcare",
+      "Industry": "Drug Manufacturers - Specialty & Generic",
+      "Country": "United Kingdom",
+      "Market Cap": "3.53B",
+      "P/E": "61.93",
+      "Volume": "1247030",
+      "Price": "46.16",
+      "Change": "0.30%"
+    },
+    {
+      "ticker": "LASR",
+      "Company": "nLIGHT Inc",
+      "Sector": "Technology",
+      "Industry": "Semiconductors",
+      "Country": "USA",
+      "Market Cap": "3.27B",
+      "P/E": "-",
+      "Volume": "2394340",
+      "Price": "58.64",
+      "Change": "-6.27%"
+    },
+    {
+      "ticker": "FIGS",
+      "Company": "Figs Inc",
+      "Sector": "Consumer Cyclical",
+      "Industry": "Apparel Manufacturing",
+      "Country": "USA",
+      "Market Cap": "2.73B",
+      "P/E": "88.18",
+      "Volume": "2787692",
+      "Price": "16.42",
+      "Change": "-3.24%"
+    },
+    {
+      "ticker": "BW",
+      "Company": "Babcock & Wilcox Enterprises Inc",
+      "Sector": "Industrials",
+      "Industry": "Specialty Industrial Machinery",
+      "Country": "USA",
+      "Market Cap": "1.46B",
+      "P/E": "-",
+      "Volume": "7980569",
+      "Price": "13.1",
+      "Change": "-1.43%"
+    },
+    {
+      "ticker": "MAMA",
+      "Company": "Mama's Creations Inc",
+      "Sector": "Consumer Defensive",
+      "Industry": "Packaged Foods",
+      "Country": "USA",
+      "Market Cap": "675.66M",
+      "P/E": "142.17",
+      "Volume": "451444",
+      "Price": "16.62",
+      "Change": "5.46%"
+    },
+    {
+      "ticker": "UMAC",
+      "Company": "Unusual Machines Inc",
+      "Sector": "Technology",
+      "Industry": "Computer Hardware",
+      "Country": "USA",
+      "Market Cap": "606.60M",
+      "P/E": "-",
+      "Volume": "7252953",
+      "Price": "16.45",
+      "Change": "7.80%"
+    }
+  ]
+}
