@@ -1,59 +1,43 @@
 #!/usr/bin/env python3
 """
-Scan S&P 500 tickers for RSI overbought/oversold.
-
-- Tickers sourced from Wikipedia (no external tickers module)
-- Prices via yfinance (no pandas_datareader get_data_yahoo)
-- RSI computed locally (no external ta_functions module)
+Fetch S&P 500 tickers and print current RSI values.
 """
 
 import datetime as dt
-import numpy as np
-import pandas as pd
-import yfinance as yf
-from urllib.request import Request, urlopen
-
-
-import pandas as pd
-from urllib.request import Request, urlopen
-
-import pandas as pd
-from urllib.request import Request, urlopen
+import json
+import os
+import sys
+import time
 from io import BytesIO
+from typing import List
+from urllib.request import Request, urlopen
+
+import pandas as pd
+try:
+    import yfinance as yf
+except ModuleNotFoundError:
+    print("Missing dependency: yfinance")
+    print("Install it with: python -m pip install yfinance")
+    sys.exit(1)
 
 UA_HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/122.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-def _read_html_with_headers(url: str) -> list[pd.DataFrame]:
-    url = (url or "").strip()
-    if not url:
-        raise ValueError("Empty URL in sources list.")
-    if not (url.startswith("http://") or url.startswith("https://")):
-        raise ValueError(f"URL missing scheme (http/https): {url!r}")
 
-    req = Request(url, headers=UA_HEADERS)
-    with urlopen(req, timeout=20) as resp:
+def _read_html_with_headers(url: str) -> List[pd.DataFrame]:
+    req = Request(url.strip(), headers=UA_HEADERS)
+    with urlopen(req, timeout=30) as resp:
         html_bytes = resp.read()
-
-    # IMPORTANT: wrap bytes so pandas doesn't treat them like a filepath
     return pd.read_html(BytesIO(html_bytes))
 
-import os
-import json
-import time
-import pandas as pd
-from urllib.request import Request, urlopen
 
-
-
-
-def sp500_tickers() -> list[str]:
+def sp500_tickers() -> List[str]:
     sources = [
         ("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", "Symbol"),
         ("https://www.slickcharts.com/sp500", "Symbol"),
@@ -62,142 +46,154 @@ def sp500_tickers() -> list[str]:
     last_err = None
     for url, col in sources:
         try:
-            tables = _read_html_with_headers(url)
-            df = tables[0]
-
-            # normalize column name
+            df = _read_html_with_headers(url)[0]
             if col not in df.columns:
                 for alt in ("Symbol", "Ticker"):
                     if alt in df.columns:
                         col = alt
                         break
-                else:
-                    raise KeyError(f"Could not find Symbol/Ticker column in {url}")
-
-            tickers = df[col].astype(str).tolist()
-            tickers = [t.replace(".", "-").strip().upper() for t in tickers]
-
+            tickers = [str(t).strip().upper().replace(".", "-") for t in df[col].tolist()]
+            tickers = [t for t in tickers if t and t != "NAN"]
             if len(tickers) >= 450:
                 return tickers
-
             raise RuntimeError(f"Unexpected ticker count {len(tickers)} from {url}")
+        except Exception as exc:
+            print(f"Ticker source failed: {url} -> {type(exc).__name__}: {exc}")
+            last_err = exc
 
-        except Exception as e:
-            print(f"Ticker source failed: {url} -> {type(e).__name__}: {e}")
-            last_err = e
-
-    fallback = [
-        "AAPL","MSFT","AMZN","NVDA","GOOGL","GOOG","META","BRK-B","LLY","AVGO",
-        "JPM","V","XOM","UNH","MA","COST","HD","PG","ABBV","MRK","ADBE","CRM"
+    print(f"Warning: failed to fetch full S&P 500 list ({last_err}). Using fallback tickers.")
+    return [
+        "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "BRK-B", "JPM",
+        "UNH", "XOM", "V", "LLY", "MA", "HD", "PG", "COST", "ABBV", "MRK",
     ]
-    print(f"Warning: failed to fetch S&P 500 tickers from the web ({last_err}).")
-    print("Using a small built-in fallback list instead.")
-    return fallback
 
 
-def sp500_tickers_cached(cache_path: str = "sp500_tickers.json", max_age_days: int = 7) -> list[str]:
-    cache_path = (cache_path or "").strip()
-    if not cache_path:
-        raise ValueError("cache_path cannot be empty (e.g., 'sp500_tickers.json').")
-
+def sp500_tickers_cached(cache_path: str = "sp500_tickers.json", max_age_days: int = 7) -> List[str]:
     if os.path.exists(cache_path):
-        age_days = (time.time() - os.path.getmtime(cache_path)) / 86400
+        age_days = (time.time() - os.path.getmtime(cache_path)) / 86400.0
         if age_days <= max_age_days:
-            with open(cache_path, "r") as f:
+            with open(cache_path, "r", encoding="utf-8") as f:
                 return json.load(f)
 
     tickers = sp500_tickers()
-    with open(cache_path, "w") as f:
+    with open(cache_path, "w", encoding="utf-8") as f:
         json.dump(tickers, f)
     return tickers
 
 
 def rsi_wilder(close: pd.Series, period: int = 14) -> pd.Series:
-    """
-    RSI using Wilder's smoothing (EMA with alpha = 1/period on gains/losses).
-    Returns a Series aligned to `close`.
-    """
     close = close.astype("float64")
     delta = close.diff()
-
     gain = delta.clip(lower=0.0)
     loss = (-delta).clip(lower=0.0)
-
-    # Wilder smoothing is equivalent to an EMA with alpha=1/period (adjust=False).
     avg_gain = gain.ewm(alpha=1 / period, adjust=False, min_periods=period).mean()
     avg_loss = loss.ewm(alpha=1 / period, adjust=False, min_periods=period).mean()
-
     rs = avg_gain / avg_loss
     rsi = 100 - (100 / (1 + rs))
-
-    # If avg_loss is 0, RSI should be 100; if avg_gain is 0, RSI should be 0.
     rsi = rsi.where(avg_loss != 0, 100.0)
     rsi = rsi.where(avg_gain != 0, 0.0)
-
     return rsi
 
 
-def main():
-    # Past year
+def _extract_close_frame(data: pd.DataFrame, requested_tickers: List[str]) -> pd.DataFrame:
+    if data.empty:
+        return pd.DataFrame()
+
+    if isinstance(data.columns, pd.MultiIndex):
+        level0 = set(data.columns.get_level_values(0))
+        level1 = set(data.columns.get_level_values(1))
+        if "Close" in level0:
+            closes = data["Close"]
+        elif "Close" in level1:
+            closes = data.xs("Close", axis=1, level=1, drop_level=True)
+        else:
+            raise RuntimeError("Could not find Close column in yfinance response.")
+        return closes
+
+    # Single ticker response with flat columns
+    if "Close" in data.columns and len(requested_tickers) == 1:
+        return pd.DataFrame({requested_tickers[0]: data["Close"]})
+
+    raise RuntimeError("Unexpected yfinance data shape while extracting Close prices.")
+
+
+def download_close_prices(
+    tickers: List[str],
+    start_date: dt.date,
+    end_date: dt.date,
+    batch_size: int = 100,
+) -> pd.DataFrame:
+    close_frames = []
+    total = len(tickers)
+
+    for i in range(0, total, batch_size):
+        chunk = tickers[i : i + batch_size]
+        chunk_label = f"{i + 1}-{min(i + batch_size, total)}"
+        print(f"Downloading prices for tickers {chunk_label} of {total}...")
+        data = yf.download(
+            tickers=chunk,
+            start=start_date,
+            end=end_date + dt.timedelta(days=1),
+            interval="1d",
+            auto_adjust=True,
+            group_by="ticker",
+            progress=False,
+            threads=True,
+        )
+        closes = _extract_close_frame(data, chunk)
+        if not closes.empty:
+            close_frames.append(closes)
+
+    if not close_frames:
+        return pd.DataFrame()
+
+    combined = pd.concat(close_frames, axis=1)
+    combined = combined.loc[:, ~combined.columns.duplicated()]
+    return combined
+
+
+def main() -> None:
     end_date = dt.date.today()
     start_date = end_date - dt.timedelta(days=365)
 
-    tickers = sp500_tickers()
+    tickers = sp500_tickers_cached()
     print(f"Loaded {len(tickers)} S&P 500 tickers")
 
-    oversold = []
-    overbought = []
+    closes = download_close_prices(tickers, start_date, end_date, batch_size=100)
+    if closes.empty:
+        raise RuntimeError("No data returned from yfinance.")
 
-    # Download in one shot for speed; auto_adjust=True yields adjusted prices-like series
-    # group_by="ticker" makes columns like ('AAPL','Close'), etc.
-    data = yf.download(
-        tickers=tickers,
-        start=start_date,
-        end=end_date + dt.timedelta(days=1),  # include end_date
-        interval="1d",
-        auto_adjust=True,
-        group_by="ticker",
-        threads=True,
-        progress=False,
-    )
-
-    if data.empty:
-        raise RuntimeError("No data returned from yfinance. Check network / rate limiting.")
-
-    # yfinance returns either:
-    # - MultiIndex columns (ticker, field) when many tickers
-    # - Single-level columns when one ticker
-    # We handle the multi-ticker case robustly:
-    if isinstance(data.columns, pd.MultiIndex):
-        # Extract Close for each ticker into a wide dataframe
-        closes = data.xs("Close", axis=1, level=1, drop_level=True)
-    else:
-        # Single ticker edge case
-        closes = pd.DataFrame({"ONLY": data["Close"]})
-
-    # Compute RSI + classification
+    rows = []
     for ticker in closes.columns:
-        try:
-            close = closes[ticker].dropna()
-            if close.shape[0] < 14 + 1:
-                print(f"{ticker}: not enough data")
-                continue
+        close = closes[ticker].dropna()
+        if close.shape[0] < 15:
+            continue
+        rsi_series = rsi_wilder(close, period=14).dropna()
+        if rsi_series.empty:
+            continue
+        rows.append(
+            {
+                "Ticker": ticker,
+                "RSI14": float(rsi_series.iloc[-1]),
+                "Close": float(close.iloc[-1]),
+            }
+        )
 
-            rsi = rsi_wilder(close, period=14)
-            mean_rsi = float(rsi.tail(14).mean())
+    if not rows:
+        raise RuntimeError("Could not compute RSI for any ticker.")
 
-            print(f"{ticker} has an RSI value of {mean_rsi:.2f}")
+    results = pd.DataFrame(rows).sort_values("RSI14")
+    oversold = results[results["RSI14"] <= 30.0]["Ticker"].tolist()
+    overbought = results[results["RSI14"] >= 70.0]["Ticker"].tolist()
 
-            if mean_rsi <= 30:
-                oversold.append(ticker)
-            elif mean_rsi >= 70:
-                overbought.append(ticker)
+    print("\nRSI (lowest to highest):")
+    print(results.to_string(index=False, formatters={"RSI14": "{:.2f}".format, "Close": "{:.2f}".format}))
 
-        except Exception as e:
-            print(f"Error processing {ticker}: {e}")
+    print(f"\nOversold (RSI <= 30): {len(oversold)}")
+    print(", ".join(oversold) if oversold else "None")
 
-    print(f"\nOversold tickers ({len(oversold)}): {oversold}")
-    print(f"Overbought tickers ({len(overbought)}): {overbought}")
+    print(f"\nOverbought (RSI >= 70): {len(overbought)}")
+    print(", ".join(overbought) if overbought else "None")
 
 
 if __name__ == "__main__":
