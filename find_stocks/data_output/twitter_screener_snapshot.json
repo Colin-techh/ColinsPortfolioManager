@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T05:48:18+00:00",
+    "sources": [
+      "yahoo_most_active",
+      "stocktwits_api"
+    ],
+    "max_tickers": 30,
+    "messages_per_ticker": 30,
+    "source_mode": "finviz_sentiment_fallback"
+  },
+  "summary": {
+    "requested_symbol_count": 25,
+    "ranked_symbol_count": 13,
+    "skipped_count": 0
+  },
+  "ranked": [
+    {
+      "symbol": "MAMA",
+      "message_count": 10,
+      "bullish_count": 7,
+      "bearish_count": 1,
+      "unlabeled_count": 2,
+      "social_sentiment_score": 0.26223,
+      "bullish_ratio_labeled": 0.875
+    },
+    {
+      "symbol": "LITE",
+      "message_count": 10,
+      "bullish_count": 7,
+      "bearish_count": 1,
+      "unlabeled_count": 2,
+      "social_sentiment_score": 0.26032999999999995,
+      "bullish_ratio_labeled": 0.875
+    },
+    {
+      "symbol": "FIGS",
+      "message_count": 10,
+      "bullish_count": 4,
+      "bearish_count": 0,
+      "unlabeled_count": 6,
+      "social_sentiment_score": 0.20376,
+      "bullish_ratio_labeled": 1.0
+    },
+    {
+      "symbol": "RSI",
+      "message_count": 10,
+      "bullish_count": 4,
+      "bearish_count": 0,
+      "unlabeled_count": 6,
+      "social_sentiment_score": 0.17488,
+      "bullish_ratio_labeled": 1.0
+    },
+    {
+      "symbol": "NGD",
+      "message_count": 10,
+      "bullish_count": 3,
+      "bearish_count": 3,
+      "unlabeled_count": 4,
+      "social_sentiment_score": 0.11889999999999998,
+      "bullish_ratio_labeled": 0.5
+    },
+    {
+      "symbol": "AG",
+      "message_count": 10,
+      "bullish_count": 3,
+      "bearish_count": 2,
+      "unlabeled_count": 5,
+      "social_sentiment_score": 0.07349,
+      "bullish_ratio_labeled": 0.6
+    },
+    {
+      "symbol": "UMAC",
+      "message_count": 10,
+      "bullish_count": 2,
+      "bearish_count": 0,
+      "unlabeled_count": 8,
+      "social_sentiment_score": 0.07065999999999999,
+      "bullish_ratio_labeled": 1.0
+    },
+    {
+      "symbol": "BW",
+      "message_count": 10,
+      "bullish_count": 2,
+      "bearish_count": 1,
+      "unlabeled_count": 7,
+      "social_sentiment_score": 0.042260000000000006,
+      "bullish_ratio_labeled": 0.6666666666666666
+    },
+    {
+      "symbol": "KRMN",
+      "message_count": 10,
+      "bullish_count": 4,
+      "bearish_count": 4,
+      "unlabeled_count": 2,
+      "social_sentiment_score": 0.03829999999999999,
+      "bullish_ratio_labeled": 0.5
+    },
+    {
+      "symbol": "KNSA",
+      "message_count": 10,
+      "bullish_count": 1,
+      "bearish_count": 1,
+      "unlabeled_count": 8,
+      "social_sentiment_score": 0.02676,
+      "bullish_ratio_labeled": 0.5
+    },
+    {
+      "symbol": "FNV",
+      "message_count": 10,
+      "bullish_count": 1,
+      "bearish_count": 1,
+      "unlabeled_count": 8,
+      "social_sentiment_score": 0.019089999999999996,
+      "bullish_ratio_labeled": 0.5
+    },
+    {
+      "symbol": "AAOI",
+      "message_count": 10,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "unlabeled_count": 10,
+      "social_sentiment_score": 0.0,
+      "bullish_ratio_labeled": null
+    },
+    {
+      "symbol": "LASR",
+      "message_count": 10,
+      "bullish_count": 2,
+      "bearish_count": 4,
+      "unlabeled_count": 4,
+      "social_sentiment_score": -0.0487,
+      "bullish_ratio_labeled": 0.3333333333333333
+    }
+  ],
+  "messages_preview": {},
+  "skipped_symbols": {}
+}

@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T05:47:20+00:00",
+    "source": "tradingview_scanner_api",
+    "columns": [
+      "name",
+      "description",
+      "close",
+      "change",
+      "volume",
+      "Recommend.All",
+      "Recommend.MA",
+      "Recommend.Other"
+    ]
+  },
+  "summary": {
+    "requested_ticker_count": 13,
+    "matched_ticker_count": 13,
+    "signal_counts": {
+      "BUY": 7,
+      "STRONG_BUY": 3,
+      "NEUTRAL": 2,
+      "SELL": 1
+    }
+  },
+  "rows": [
+    {
+      "ticker": "FNV",
+      "exchange": "NYSE",
+      "description": "Franco-Nevada Corporation",
+      "close": 259.75,
+      "change_percent": 1.723125122381048,
+      "volume": 1133593.0,
+      "recommend_all": 0.15454545454545454,
+      "recommend_ma": 0.4,
+      "recommend_oscillators": -0.09090909090909091,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "LITE",
+      "exchange": "NASDAQ",
+      "description": "Lumentum Holdings, Inc.",
+      "close": 558.44,
+      "change_percent": -14.194400909621708,
+      "volume": 8754204.0,
+      "recommend_all": -0.1575757575757576,
+      "recommend_ma": -0.13333333333333333,
+      "recommend_oscillators": -0.18181818181818182,
+      "signal": "SELL"
+    },
+    {
+      "ticker": "KRMN",
+      "exchange": "NYSE",
+      "description": "Karman Holdings Inc.",
+      "close": 100.54,
+      "change_percent": 3.500102944204247,
+      "volume": 4077651.0,
+      "recommend_all": 0.5363636363636364,
+      "recommend_ma": 0.8,
+      "recommend_oscillators": 0.2727272727272727,
+      "signal": "STRONG_BUY"
+    },
+    {
+      "ticker": "AG",
+      "exchange": "NYSE",
+      "description": "First Majestic Silver Corp.",
+      "close": 25.815,
+      "change_percent": -1.7320137038446832,
+      "volume": 19376742.0,
+      "recommend_all": -0.024242424242424246,
+      "recommend_ma": 0.13333333333333333,
+      "recommend_oscillators": -0.18181818181818182,
+      "signal": "NEUTRAL"
+    },
+    {
+      "ticker": "NGD",
+      "exchange": "AMEX",
+      "description": "New Gold Inc.",
+      "close": 11.21,
+      "change_percent": 0.35810205908684806,
+      "volume": 11129630.0,
+      "recommend_all": -0.045454545454545456,
+      "recommend_ma": 0.0,
+      "recommend_oscillators": -0.09090909090909091,
+      "signal": "NEUTRAL"
+    },
+    {
+      "ticker": "AAOI",
+      "exchange": "NASDAQ",
+      "description": "Applied Optoelectronics, Inc.",
+      "close": 95.58,
+      "change_percent": -5.497330433063083,
+      "volume": 15239217.0,
+      "recommend_all": 0.35454545454545455,
+      "recommend_ma": 0.8,
+      "recommend_oscillators": -0.09090909090909091,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "RSI",
+      "exchange": "NYSE",
+      "description": "Rush Street Interactive, Inc. Class A",
+      "close": 20.87,
+      "change_percent": -0.047892720306503885,
+      "volume": 1715761.0,
+      "recommend_all": 0.4,
+      "recommend_ma": 0.8,
+      "recommend_oscillators": 0.0,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "KNSA",
+      "exchange": "NASDAQ",
+      "description": "Kiniksa Pharmaceuticals International, plc Class A",
+      "close": 46.16,
+      "change_percent": 0.3042155584528324,
+      "volume": 1257718.0,
+      "recommend_all": 0.4,
+      "recommend_ma": 0.8,
+      "recommend_oscillators": 0.0,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "LASR",
+      "exchange": "NASDAQ",
+      "description": "nLIGHT, Inc.",
+      "close": 58.64,
+      "change_percent": -6.26598465473146,
+      "volume": 2405817.0,
+      "recommend_all": 0.24545454545454548,
+      "recommend_ma": 0.4,
+      "recommend_oscillators": 0.09090909090909091,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "FIGS",
+      "exchange": "NYSE",
+      "description": "FIGS, Inc. Class A",
+      "close": 16.42,
+      "change_percent": -3.2410135533293882,
+      "volume": 2788409.0,
+      "recommend_all": 0.26363636363636367,
+      "recommend_ma": 0.8,
+      "recommend_oscillators": -0.2727272727272727,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "BW",
+      "exchange": "NYSE",
+      "description": "Babcock & Wilcox Enterprises Inc",
+      "close": 13.1,
+      "change_percent": -1.4296463506395751,
+      "volume": 8004992.0,
+      "recommend_all": 0.5121212121212121,
+      "recommend_ma": 0.9333333333333333,
+      "recommend_oscillators": 0.09090909090909091,
+      "signal": "STRONG_BUY"
+    },
+    {
+      "ticker": "MAMA",
+      "exchange": "NASDAQ",
+      "description": "Mama's Creations, Inc.",
+      "close": 16.62,
+      "change_percent": 5.45685279187818,
+      "volume": 467398.0,
+      "recommend_all": 0.3090909090909091,
+      "recommend_ma": 0.8,
+      "recommend_oscillators": -0.18181818181818182,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "UMAC",
+      "exchange": "AMEX",
+      "description": "Unusual Machines Inc.",
+      "close": 16.45,
+      "change_percent": 7.798165137614675,
+      "volume": 7283089.0,
+      "recommend_all": 0.6484848484848484,
+      "recommend_ma": 0.9333333333333333,
+      "recommend_oscillators": 0.36363636363636365,
+      "signal": "STRONG_BUY"
+    }
+  ]
+}
