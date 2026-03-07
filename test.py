@@ -9,7 +9,7 @@ import os
 import sys
 import time
 from io import BytesIO
-from typing import List
+from typing import Dict, List
 from urllib.request import Request, urlopen
 
 import pandas as pd
@@ -28,6 +28,10 @@ UA_HEADERS = {
     ),
     "Accept-Language": "en-US,en;q=0.9",
 }
+
+OUTPUT_DIR = os.path.join("find_stocks", "data_output")
+TICKER_CACHE_PATH = os.path.join(OUTPUT_DIR, "sp500_tickers.json")
+RSI_OUTPUT_PATH = os.path.join(OUTPUT_DIR, "sp500_rsi_snapshot.json")
 
 
 def _read_html_with_headers(url: str) -> List[pd.DataFrame]:
@@ -68,7 +72,12 @@ def sp500_tickers() -> List[str]:
     ]
 
 
-def sp500_tickers_cached(cache_path: str = "sp500_tickers.json", max_age_days: int = 7) -> List[str]:
+def ensure_output_dir(path: str = OUTPUT_DIR) -> None:
+    os.makedirs(path, exist_ok=True)
+
+
+def sp500_tickers_cached(cache_path: str = TICKER_CACHE_PATH, max_age_days: int = 7) -> List[str]:
+    ensure_output_dir()
     if os.path.exists(cache_path):
         age_days = (time.time() - os.path.getmtime(cache_path)) / 86400.0
         if age_days <= max_age_days:
@@ -77,7 +86,7 @@ def sp500_tickers_cached(cache_path: str = "sp500_tickers.json", max_age_days: i
 
     tickers = sp500_tickers()
     with open(cache_path, "w", encoding="utf-8") as f:
-        json.dump(tickers, f)
+        json.dump(tickers, f, indent=2)
     return tickers
 
 
@@ -152,7 +161,64 @@ def download_close_prices(
     return combined
 
 
+def write_rsi_output_json(
+    output_path: str,
+    start_date: dt.date,
+    end_date: dt.date,
+    period: int,
+    results: pd.DataFrame,
+    oversold: List[str],
+    overbought: List[str],
+    skipped: Dict[str, str],
+) -> None:
+    ensure_output_dir(os.path.dirname(output_path))
+
+    records = [
+        {
+            "ticker": str(row["Ticker"]),
+            "rsi14": float(row["RSI14"]),
+            "close": float(row["Close"]),
+        }
+        for _, row in results.iterrows()
+    ]
+
+    payload = {
+        "meta": {
+            "generated_at_utc": dt.datetime.utcnow().replace(microsecond=0).isoformat() + "Z",
+            "date_range": {
+                "start": start_date.isoformat(),
+                "end": end_date.isoformat(),
+            },
+            "indicator": {
+                "name": "RSI",
+                "method": "Wilder",
+                "period": period,
+            },
+            "source": "yfinance",
+        },
+        "summary": {
+            "ticker_count_total": int(results.shape[0] + len(skipped)),
+            "ticker_count_computed": int(results.shape[0]),
+            "ticker_count_skipped": int(len(skipped)),
+            "oversold_threshold": 30.0,
+            "overbought_threshold": 70.0,
+            "oversold_count": int(len(oversold)),
+            "overbought_count": int(len(overbought)),
+        },
+        "screening_lists": {
+            "oversold_tickers": oversold,
+            "overbought_tickers": overbought,
+        },
+        "rsi_ranked": records,
+        "skipped_tickers": skipped,
+    }
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+
+
 def main() -> None:
+    rsi_period = 14
     end_date = dt.date.today()
     start_date = end_date - dt.timedelta(days=365)
 
@@ -164,12 +230,15 @@ def main() -> None:
         raise RuntimeError("No data returned from yfinance.")
 
     rows = []
+    skipped = {}
     for ticker in closes.columns:
         close = closes[ticker].dropna()
         if close.shape[0] < 15:
+            skipped[ticker] = "insufficient_price_history"
             continue
-        rsi_series = rsi_wilder(close, period=14).dropna()
+        rsi_series = rsi_wilder(close, period=rsi_period).dropna()
         if rsi_series.empty:
+            skipped[ticker] = "rsi_not_computable"
             continue
         rows.append(
             {
@@ -194,6 +263,18 @@ def main() -> None:
 
     print(f"\nOverbought (RSI >= 70): {len(overbought)}")
     print(", ".join(overbought) if overbought else "None")
+
+    write_rsi_output_json(
+        output_path=RSI_OUTPUT_PATH,
+        start_date=start_date,
+        end_date=end_date,
+        period=rsi_period,
+        results=results,
+        oversold=oversold,
+        overbought=overbought,
+        skipped=skipped,
+    )
+    print(f"\nSaved structured JSON output to: {RSI_OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
