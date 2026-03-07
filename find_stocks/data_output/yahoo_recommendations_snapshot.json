@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T05:54:35+00:00",
+    "source": "yahoo_quoteSummary_financialData",
+    "scale": "1=strong_buy, 5=sell"
+  },
+  "summary": {
+    "requested_ticker_count": 13,
+    "fetched_ticker_count": 13,
+    "skipped_count": 0,
+    "bucket_counts": {
+      "buy": 6,
+      "strong_buy": 5,
+      "unknown": 2
+    }
+  },
+  "rows": [
+    {
+      "ticker": "KNSA",
+      "recommendation_mean": 1.125,
+      "recommendation_key": "strong_buy",
+      "analyst_count": 8,
+      "target_mean_price": 56.625,
+      "bucket": "strong_buy"
+    },
+    {
+      "ticker": "MAMA",
+      "recommendation_mean": 1.16667,
+      "recommendation_key": "strong_buy",
+      "analyst_count": 6,
+      "target_mean_price": 21.83333,
+      "bucket": "strong_buy"
+    },
+    {
+      "ticker": "LASR",
+      "recommendation_mean": 1.375,
+      "recommendation_key": "strong_buy",
+      "analyst_count": 7,
+      "target_mean_price": 73.5,
+      "bucket": "strong_buy"
+    },
+    {
+      "ticker": "UMAC",
+      "recommendation_mean": 1.4,
+      "recommendation_key": "strong_buy",
+      "analyst_count": 5,
+      "target_mean_price": 19.2,
+      "bucket": "strong_buy"
+    },
+    {
+      "ticker": "BW",
+      "recommendation_mean": 1.5,
+      "recommendation_key": "strong_buy",
+      "analyst_count": 4,
+      "target_mean_price": 14.5,
+      "bucket": "strong_buy"
+    },
+    {
+      "ticker": "LITE",
+      "recommendation_mean": 1.54545,
+      "recommendation_key": "buy",
+      "analyst_count": 22,
+      "target_mean_price": 655.5455,
+      "bucket": "buy"
+    },
+    {
+      "ticker": "FNV",
+      "recommendation_mean": 2.0625,
+      "recommendation_key": "buy",
+      "analyst_count": 8,
+      "target_mean_price": 285.125,
+      "bucket": "buy"
+    },
+    {
+      "ticker": "NGD",
+      "recommendation_mean": 2.16667,
+      "recommendation_key": "buy",
+      "analyst_count": 4,
+      "target_mean_price": 12.5625,
+      "bucket": "buy"
+    },
+    {
+      "ticker": "AG",
+      "recommendation_mean": 2.16667,
+      "recommendation_key": "buy",
+      "analyst_count": 2,
+      "target_mean_price": 26.5,
+      "bucket": "buy"
+    },
+    {
+      "ticker": "FIGS",
+      "recommendation_mean": 2.22222,
+      "recommendation_key": "buy",
+      "analyst_count": 7,
+      "target_mean_price": 15.21429,
+      "bucket": "buy"
+    },
+    {
+      "ticker": "AAOI",
+      "recommendation_mean": 2.33333,
+      "recommendation_key": "buy",
+      "analyst_count": 5,
+      "target_mean_price": 77.3,
+      "bucket": "buy"
+    },
+    {
+      "ticker": "KRMN",
+      "recommendation_mean": null,
+      "recommendation_key": "none",
+      "analyst_count": 9,
+      "target_mean_price": 113.77778,
+      "bucket": null
+    },
+    {
+      "ticker": "RSI",
+      "recommendation_mean": null,
+      "recommendation_key": "none",
+      "analyst_count": 9,
+      "target_mean_price": 24.55556,
+      "bucket": null
+    }
+  ],
+  "skipped_tickers": {}
+}

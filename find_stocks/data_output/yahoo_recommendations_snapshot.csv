@@ -1,0 +1,14 @@
+ticker,recommendation_mean,recommendation_key,analyst_count,target_mean_price,bucket
+KNSA,1.125,strong_buy,8,56.625,strong_buy
+MAMA,1.16667,strong_buy,6,21.83333,strong_buy
+LASR,1.375,strong_buy,7,73.5,strong_buy
+UMAC,1.4,strong_buy,5,19.2,strong_buy
+BW,1.5,strong_buy,4,14.5,strong_buy
+LITE,1.54545,buy,22,655.5455,buy
+FNV,2.0625,buy,8,285.125,buy
+NGD,2.16667,buy,4,12.5625,buy
+AG,2.16667,buy,2,26.5,buy
+FIGS,2.22222,buy,7,15.21429,buy
+AAOI,2.33333,buy,5,77.3,buy
+KRMN,,none,9,113.77778,
+RSI,,none,9,24.55556,
