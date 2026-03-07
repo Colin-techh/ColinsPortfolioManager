@@ -1,0 +1,1436 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-03-07T05:34:43+00:00",
+    "source": "finviz",
+    "sentiment_model": "nltk_vader",
+    "headlines_per_ticker": 10
+  },
+  "summary": {
+    "requested_ticker_count": 13,
+    "scored_headline_count": 130,
+    "ticker_summary_count": 13,
+    "skipped_count": 0
+  },
+  "ranked_tickers": [
+    {
+      "ticker": "MAMA",
+      "headline_count": 10,
+      "mean_sentiment": 0.26223,
+      "median_sentiment": 0.35,
+      "positive_headlines": 7,
+      "neutral_headlines": 2,
+      "negative_headlines": 1
+    },
+    {
+      "ticker": "LITE",
+      "headline_count": 10,
+      "mean_sentiment": 0.26032999999999995,
+      "median_sentiment": 0.296,
+      "positive_headlines": 7,
+      "neutral_headlines": 2,
+      "negative_headlines": 1
+    },
+    {
+      "ticker": "FIGS",
+      "headline_count": 10,
+      "mean_sentiment": 0.20376,
+      "median_sentiment": 0.0,
+      "positive_headlines": 4,
+      "neutral_headlines": 6,
+      "negative_headlines": 0
+    },
+    {
+      "ticker": "RSI",
+      "headline_count": 10,
+      "mean_sentiment": 0.17488,
+      "median_sentiment": 0.0,
+      "positive_headlines": 4,
+      "neutral_headlines": 6,
+      "negative_headlines": 0
+    },
+    {
+      "ticker": "NGD",
+      "headline_count": 10,
+      "mean_sentiment": 0.11889999999999998,
+      "median_sentiment": 0.0,
+      "positive_headlines": 3,
+      "neutral_headlines": 4,
+      "negative_headlines": 3
+    },
+    {
+      "ticker": "AG",
+      "headline_count": 10,
+      "mean_sentiment": 0.07349,
+      "median_sentiment": 0.0,
+      "positive_headlines": 3,
+      "neutral_headlines": 5,
+      "negative_headlines": 2
+    },
+    {
+      "ticker": "UMAC",
+      "headline_count": 10,
+      "mean_sentiment": 0.07065999999999999,
+      "median_sentiment": 0.0,
+      "positive_headlines": 2,
+      "neutral_headlines": 8,
+      "negative_headlines": 0
+    },
+    {
+      "ticker": "BW",
+      "headline_count": 10,
+      "mean_sentiment": 0.042260000000000006,
+      "median_sentiment": 0.0,
+      "positive_headlines": 2,
+      "neutral_headlines": 7,
+      "negative_headlines": 1
+    },
+    {
+      "ticker": "KRMN",
+      "headline_count": 10,
+      "mean_sentiment": 0.03829999999999999,
+      "median_sentiment": -0.0178,
+      "positive_headlines": 4,
+      "neutral_headlines": 2,
+      "negative_headlines": 4
+    },
+    {
+      "ticker": "KNSA",
+      "headline_count": 10,
+      "mean_sentiment": 0.02676,
+      "median_sentiment": 0.0,
+      "positive_headlines": 1,
+      "neutral_headlines": 8,
+      "negative_headlines": 1
+    },
+    {
+      "ticker": "FNV",
+      "headline_count": 10,
+      "mean_sentiment": 0.019089999999999996,
+      "median_sentiment": 0.0,
+      "positive_headlines": 1,
+      "neutral_headlines": 8,
+      "negative_headlines": 1
+    },
+    {
+      "ticker": "AAOI",
+      "headline_count": 10,
+      "mean_sentiment": 0.0,
+      "median_sentiment": 0.0,
+      "positive_headlines": 0,
+      "neutral_headlines": 10,
+      "negative_headlines": 0
+    },
+    {
+      "ticker": "LASR",
+      "headline_count": 10,
+      "mean_sentiment": -0.0487,
+      "median_sentiment": 0.0,
+      "positive_headlines": 2,
+      "neutral_headlines": 4,
+      "negative_headlines": 4
+    }
+  ],
+  "headlines": [
+    {
+      "ticker": "FNV",
+      "datetime_raw": "Mar-06-26 07:47AM",
+      "published_at": "2026-03-06T07:47:00",
+      "headline": "MEOH's Q4 Earnings Miss Estimates, Revenues Up Y/Y on Higher Volumes  (Zacks)",
+      "sentiment_compound": -0.1531,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.873,
+      "sentiment_neg": 0.127
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "07:20AM",
+      "published_at": "2026-03-06T07:20:00",
+      "headline": "Intrepid Potash's Q4 Earnings Beat Estimates, Revenues Up Y/Y  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "04:42AM",
+      "published_at": "2026-03-06T04:42:00",
+      "headline": "Zacks Industry Outlook Highlights Agnico Eagle Mines, Franco-Nevada, Equinox Gold, IAMGOLD and Eldorado Gold  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "Mar-05-26 08:41AM",
+      "published_at": "2026-03-05T08:41:00",
+      "headline": "5 Gold Stocks to Buy to Ride Solid Price & Demand Trends  (Zacks)",
+      "sentiment_compound": 0.0258,
+      "sentiment_pos": 0.132,
+      "sentiment_neu": 0.744,
+      "sentiment_neg": 0.124
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "Mar-03-26 12:00PM",
+      "published_at": "2026-03-03T12:00:00",
+      "headline": "Franco-Nevada (FNV) Is Up 7.76% in One Week: What You Should Know  (Zacks) -5.58%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "09:40AM",
+      "published_at": "2026-03-03T09:40:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "09:40AM",
+      "published_at": "2026-03-03T09:40:00",
+      "headline": "Is FrancoNevada (FNV) Outperforming Other Basic Materials Stocks This Year?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "Feb-24-26 05:00AM",
+      "published_at": "2026-02-24T05:00:00",
+      "headline": "Minerals 260 secures $155.5m funding for Bullabulling Gold Project  (Mining Technology)",
+      "sentiment_compound": 0.3182,
+      "sentiment_pos": 0.187,
+      "sentiment_neu": 0.813,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "Feb-22-26 05:36PM",
+      "published_at": "2026-02-22T17:36:00",
+      "headline": "Franco-Nevada Announces A$220 Million Financing Package with Minerals 260 for the Bullabulling Gold Project  (PR Newswire)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FNV",
+      "datetime_raw": "Feb-12-26 07:22AM",
+      "published_at": "2026-02-12T07:22:00",
+      "headline": "Franco-Nevada Announces $250 Million Royalty Financing with i-80 Gold  (PR Newswire) -7.09%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "Mar-06-26 06:35PM",
+      "published_at": "2026-03-06T18:35:00",
+      "headline": "Nvidia-Tied AI Stocks Vertiv, Lumentum, Coherent To Join S&P 500 Index  (Investor's Business Daily) -14.19%",
+      "sentiment_compound": 0.296,
+      "sentiment_pos": 0.136,
+      "sentiment_neu": 0.864,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "06:07PM",
+      "published_at": "2026-03-06T18:07:00",
+      "headline": "Vertiv, Lumentum, Coherent, and EchoStar to Join S&P 500  (Barrons.com)",
+      "sentiment_compound": 0.296,
+      "sentiment_pos": 0.196,
+      "sentiment_neu": 0.804,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "06:39PM",
+      "published_at": "2026-03-06T18:39:00",
+      "headline": "Vertiv Holdings, Lumentum Holdings, Coherent, and EchoStar Set to Join S&P 500; Others to Join S&P 100, S&P MidCap 400, and S&P SmallCap 600  (PR Newswire)",
+      "sentiment_compound": 0.5267,
+      "sentiment_pos": 0.155,
+      "sentiment_neu": 0.845,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "06:18PM",
+      "published_at": "2026-03-06T18:18:00",
+      "headline": "Solstice Advanced Materials and SiTime Join the S&P MidCap 400 As AI Stocks Reshuffle the Index  (24/7 Wall St.)",
+      "sentiment_compound": 0.4939,
+      "sentiment_pos": 0.198,
+      "sentiment_neu": 0.802,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "06:06PM",
+      "published_at": "2026-03-06T18:06:00",
+      "headline": "Vertiv and EchoStar lead tech surge in S&P 500 rebalance  (Investing.com)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "06:05PM",
+      "published_at": "2026-03-06T18:05:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "06:05PM",
+      "published_at": "2026-03-06T18:05:00",
+      "headline": "MU, LRCX, AMAT, GEV All Added to the S&P 100 As AI Stocks Gain Influence  (24/7 Wall St.)",
+      "sentiment_compound": 0.5267,
+      "sentiment_pos": 0.167,
+      "sentiment_neu": 0.833,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "05:51PM",
+      "published_at": "2026-03-06T17:51:00",
+      "headline": "Lumentum, Coherent, and Vertiv Added to the S&P 500 As AI Stocks Dominate Rebalancing  (24/7 Wall St.)",
+      "sentiment_compound": -0.128,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.914,
+      "sentiment_neg": 0.086
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "03:30PM",
+      "published_at": "2026-03-06T15:30:00",
+      "headline": "S&P 500 Rebalancing Tonight: Could Vertiv, SoFi, or Lumentum Join the Index?  (24/7 Wall St.)",
+      "sentiment_compound": 0.296,
+      "sentiment_pos": 0.136,
+      "sentiment_neu": 0.864,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LITE",
+      "datetime_raw": "02:40PM",
+      "published_at": "2026-03-06T14:40:00",
+      "headline": "S&P 500 changes are due out soon. These AI stocks could join the index.  (MarketWatch)",
+      "sentiment_compound": 0.296,
+      "sentiment_pos": 0.136,
+      "sentiment_neu": 0.864,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "Mar-06-26 01:18PM",
+      "published_at": "2026-03-06T13:18:00",
+      "headline": "Stocks Tumble, Crude Tops $91 For First Time Since October 2023: What's Moving Markets Friday?  (Benzinga)",
+      "sentiment_compound": -0.1027,
+      "sentiment_pos": 0.157,
+      "sentiment_neu": 0.667,
+      "sentiment_neg": 0.176
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "10:27AM",
+      "published_at": "2026-03-06T10:27:00",
+      "headline": "Google Grabs Attention, But Funds Go Crazy For This 'Pick-And-Shovel' AI Stock  (Investor's Business Daily)",
+      "sentiment_compound": -0.4767,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.819,
+      "sentiment_neg": 0.181
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "09:31AM",
+      "published_at": "2026-03-06T09:31:00",
+      "headline": "Marvell upgraded, Trade Desk downgraded: Wall Street's top analyst calls  (The Fly)",
+      "sentiment_compound": 0.2023,
+      "sentiment_pos": 0.141,
+      "sentiment_neu": 0.859,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "08:23AM",
+      "published_at": "2026-03-06T08:23:00",
+      "headline": "Lockheed and 5 More Defense Stocks With Strong ProspectsWhether Theres War or Peace  (Barrons.com)",
+      "sentiment_compound": 0.5709,
+      "sentiment_pos": 0.4,
+      "sentiment_neu": 0.419,
+      "sentiment_neg": 0.181
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "02:30AM",
+      "published_at": "2026-03-06T02:30:00",
+      "headline": "6 Defense Stocks With Strong Prospects  (Barrons.com)",
+      "sentiment_compound": 0.7184,
+      "sentiment_pos": 0.7,
+      "sentiment_neu": 0.3,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "11:19AM",
+      "published_at": "2026-03-06T11:19:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "Mar-05-26 11:19AM",
+      "published_at": "2026-03-05T11:19:00",
+      "headline": "Lockheed Martin and 5 Other Stocks That Can Benefit From the U.S. Restocking Its Missiles  (Barrons.com)",
+      "sentiment_compound": 0.4588,
+      "sentiment_pos": 0.176,
+      "sentiment_neu": 0.824,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "Mar-03-26 04:09PM",
+      "published_at": "2026-03-03T16:09:00",
+      "headline": "Nasdaq leads losses as Iran conflict widens, Trump offers to protect shipping  (Proactive) +8.53%",
+      "sentiment_compound": -0.34,
+      "sentiment_pos": 0.14,
+      "sentiment_neu": 0.591,
+      "sentiment_neg": 0.269
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "03:36PM",
+      "published_at": "2026-03-03T15:36:00",
+      "headline": "Dow and Nasdaq halve losses as market ponders Iran conflict impact  (Proactive)",
+      "sentiment_compound": -0.6124,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.667,
+      "sentiment_neg": 0.333
+    },
+    {
+      "ticker": "KRMN",
+      "datetime_raw": "02:00PM",
+      "published_at": "2026-03-03T14:00:00",
+      "headline": "Missile megatrend still underestimated despite Iran conflict, says Citi  (Proactive)",
+      "sentiment_compound": -0.0356,
+      "sentiment_pos": 0.163,
+      "sentiment_neu": 0.663,
+      "sentiment_neg": 0.174
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Mar-05-26 09:00AM",
+      "published_at": "2026-03-05T09:00:00",
+      "headline": "The Numbers Are In: Silver Mining's Best Year Just Set a New Floor  (PR Newswire) -8.31%",
+      "sentiment_compound": 0.6369,
+      "sentiment_pos": 0.231,
+      "sentiment_neu": 0.769,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Mar-04-26 09:40AM",
+      "published_at": "2026-03-04T09:40:00",
+      "headline": "Has First Majestic Silver (AG) Outpaced Other Basic Materials Stocks This Year?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Mar-01-26 10:31AM",
+      "published_at": "2026-03-01T10:31:00",
+      "headline": "Netflix, Dell, And IonQ Are Among the Top 10 Large-Cap Gainers Last Week (Feb. 23-Feb. 27): Are the Others in Your Portfolio?  (Benzinga)",
+      "sentiment_compound": 0.2023,
+      "sentiment_pos": 0.076,
+      "sentiment_neu": 0.924,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Feb-27-26 10:59AM",
+      "published_at": "2026-02-27T10:59:00",
+      "headline": "PAAS vs. AG: Which Silver Mining Stock Should You Bet On?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Feb-26-26 10:35AM",
+      "published_at": "2026-02-26T10:35:00",
+      "headline": "Can First Majestic's Higher Silver Production Boost Its Long-Term Growth?  (Zacks) +5.75%",
+      "sentiment_compound": 0.6486,
+      "sentiment_pos": 0.346,
+      "sentiment_neu": 0.654,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "07:03PM",
+      "published_at": "2026-02-26T19:03:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Feb-25-26 07:03PM",
+      "published_at": "2026-02-25T19:03:00",
+      "headline": "3 Silver Mining Stocks That Could Keep Surging  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "03:02PM",
+      "published_at": "2026-02-25T15:02:00",
+      "headline": "Silver In The Crossfire: Mexico's Cartel Turmoil Threatens Mines  (Benzinga)",
+      "sentiment_compound": -0.6249,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.611,
+      "sentiment_neg": 0.389
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "Feb-24-26 11:50AM",
+      "published_at": "2026-02-24T11:50:00",
+      "headline": "Gold & Silver Shine Again on Fresh Tariff Threats: 4 Stocks to Buy  (Zacks)",
+      "sentiment_compound": -0.128,
+      "sentiment_pos": 0.152,
+      "sentiment_neu": 0.662,
+      "sentiment_neg": 0.185
+    },
+    {
+      "ticker": "AG",
+      "datetime_raw": "11:23AM",
+      "published_at": "2026-02-24T11:23:00",
+      "headline": "PAAS Delivers Record Revenues in 2025: Can the Rally Continue?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Mar-06-26 07:47AM",
+      "published_at": "2026-03-06T07:47:00",
+      "headline": "MEOH's Q4 Earnings Miss Estimates, Revenues Up Y/Y on Higher Volumes  (Zacks)",
+      "sentiment_compound": -0.1531,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.873,
+      "sentiment_neg": 0.127
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "07:20AM",
+      "published_at": "2026-03-06T07:20:00",
+      "headline": "Intrepid Potash's Q4 Earnings Beat Estimates, Revenues Up Y/Y  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Mar-05-26 05:50PM",
+      "published_at": "2026-03-05T17:50:00",
+      "headline": "New Gold (NGD) Declines More Than Market: Some Information for Investors  (Zacks) -5.18%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Mar-04-26 09:30AM",
+      "published_at": "2026-03-04T09:30:00",
+      "headline": "Wall Street Bulls Look Optimistic About New Gold (NGD): Should You Buy?  (Zacks)",
+      "sentiment_compound": 0.3182,
+      "sentiment_pos": 0.161,
+      "sentiment_neu": 0.839,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Mar-02-26 12:45PM",
+      "published_at": "2026-03-02T12:45:00",
+      "headline": "3 Reasons Growth Investors Will Love New Gold (NGD)  (Zacks)",
+      "sentiment_compound": 0.7783,
+      "sentiment_pos": 0.493,
+      "sentiment_neu": 0.507,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "05:50PM",
+      "published_at": "2026-03-02T17:50:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Feb-27-26 05:50PM",
+      "published_at": "2026-02-27T17:50:00",
+      "headline": "Why the Market Dipped But New Gold (NGD) Gained Today  (Zacks)",
+      "sentiment_compound": 0.5267,
+      "sentiment_pos": 0.254,
+      "sentiment_neu": 0.746,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Feb-25-26 09:40AM",
+      "published_at": "2026-02-25T09:40:00",
+      "headline": "Has Hochschild Mining (HCHDF) Outpaced Other Basic Materials Stocks This Year?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Feb-24-26 11:50AM",
+      "published_at": "2026-02-24T11:50:00",
+      "headline": "Gold & Silver Shine Again on Fresh Tariff Threats: 4 Stocks to Buy  (Zacks)",
+      "sentiment_compound": -0.128,
+      "sentiment_pos": 0.152,
+      "sentiment_neu": 0.662,
+      "sentiment_neg": 0.185
+    },
+    {
+      "ticker": "NGD",
+      "datetime_raw": "Feb-23-26 10:26AM",
+      "published_at": "2026-02-23T10:26:00",
+      "headline": "Century Aluminum Q4 Earnings Miss Estimates, Decline Y/Y  (Zacks)",
+      "sentiment_compound": -0.1531,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.833,
+      "sentiment_neg": 0.167
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "Mar-04-26 09:02AM",
+      "published_at": "2026-03-04T09:02:00",
+      "headline": "Coherent, Lumentum, and AAOI Jump in Premarket Trading Wednesday  (24/7 Wall St.)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "Mar-03-26 06:31PM",
+      "published_at": "2026-03-03T18:31:00",
+      "headline": "Credo Drops 15%, Lumentum 11%, and AAOI 7% In Optics Sell Off  (24/7 Wall St.) -6.99%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "11:18AM",
+      "published_at": "2026-03-03T11:18:00",
+      "headline": "Applied Optoelectronics CFO Flags Laser Bottleneck as Hyperscalers Push 800G and 1.6T Optics  (MarketBeat)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "03:55AM",
+      "published_at": "2026-03-03T03:55:00",
+      "headline": "Zacks Investment Ideas feature highlights: Microsoft, NVIDIA, Fastly and Applied Optoelectronics  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "Mar-02-26 06:26PM",
+      "published_at": "2026-03-02T18:26:00",
+      "headline": "As Missiles Fly, is it Time to Buy?  (Zacks) +21.70%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "04:02PM",
+      "published_at": "2026-03-02T16:02:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "04:02PM",
+      "published_at": "2026-03-02T16:02:00",
+      "headline": "Lumentum, Coherent Surge On Nvidia's Optical Networking Investments  (Investor's Business Daily)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "01:38PM",
+      "published_at": "2026-03-02T13:38:00",
+      "headline": "How Applied Optoelectronics became the latest viral AI stock  (MarketWatch)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "12:28PM",
+      "published_at": "2026-03-02T12:28:00",
+      "headline": "March Momentum: Why U.S. Equities are Primed for a Rally  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "AAOI",
+      "datetime_raw": "11:42AM",
+      "published_at": "2026-03-02T11:42:00",
+      "headline": "Applied Optoelectronics Stock Is Soaring Monday: What's Driving The Action?  (Benzinga)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "Feb-25-26 09:06AM",
+      "published_at": "2026-02-25T09:06:00",
+      "headline": "5 Solid Discretionary Stocks to Grab as Consumer Confidence Rebounds  (Zacks)",
+      "sentiment_compound": 0.5994,
+      "sentiment_pos": 0.38,
+      "sentiment_neu": 0.62,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "Feb-24-26 12:36AM",
+      "published_at": "2026-02-24T00:36:00",
+      "headline": "5 Must-Read Analyst Questions From Rush Street Interactive's Q4 Earnings Call  (StockStory)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "Feb-23-26 12:17PM",
+      "published_at": "2026-02-23T12:17:00",
+      "headline": "3 Key Stocks In 1 Overlooked Sector I Think Are Big Buying Opportunities In 2026  (24/7 Wall St.)",
+      "sentiment_compound": 0.3612,
+      "sentiment_pos": 0.156,
+      "sentiment_neu": 0.778,
+      "sentiment_neg": 0.066
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "Feb-20-26 12:20PM",
+      "published_at": "2026-02-20T12:20:00",
+      "headline": "Surging Earnings Estimates Signal Upside for Rush Street Interactive (RSI) Stock  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "09:55AM",
+      "published_at": "2026-02-20T09:55:00",
+      "headline": "Wall Street Analysts See a 30.39% Upside in Rush Street Interactive (RSI): Can the Stock Really Move This High?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "03:56PM",
+      "published_at": "2026-02-20T15:56:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "Feb-18-26 03:56PM",
+      "published_at": "2026-02-18T15:56:00",
+      "headline": "Why Is Rush Street Interactive (RSI) Stock Rocketing Higher Today  (StockStory) +7.32%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "09:50AM",
+      "published_at": "2026-02-18T09:50:00",
+      "headline": "Palantir upgraded, Workday downgraded: Wall Street's top analyst calls  (The Fly)",
+      "sentiment_compound": 0.2023,
+      "sentiment_pos": 0.153,
+      "sentiment_neu": 0.847,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "08:35AM",
+      "published_at": "2026-02-18T08:35:00",
+      "headline": "RSI Q4 2025 Deep Dive: Online Casino Growth, Tax Headwinds, and New Market Prospects  (StockStory)",
+      "sentiment_compound": 0.5859,
+      "sentiment_pos": 0.27,
+      "sentiment_neu": 0.73,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "RSI",
+      "datetime_raw": "08:30AM",
+      "published_at": "2026-02-18T08:30:00",
+      "headline": "Rush Street Interactive, Inc. Q4 2025 Earnings Call Summary  (Moby)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "Mar-04-26 01:35PM",
+      "published_at": "2026-03-04T13:35:00",
+      "headline": "Xenon Pharmaceuticals Stock Sees RS Rating Rise To 77  (Investor's Business Daily)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "Feb-26-26 08:37AM",
+      "published_at": "2026-02-26T08:37:00",
+      "headline": "Kiniksa price target raised to $53 from $50 at Wedbush  (TipRanks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "Feb-25-26 08:17PM",
+      "published_at": "2026-02-25T20:17:00",
+      "headline": "Nurix Therapeutics Stock Sees RS Rating Jump To 82  (Investor's Business Daily)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "04:01PM",
+      "published_at": "2026-02-25T16:01:00",
+      "headline": "Kiniksa Pharmaceuticals to Present at TD Cowen 46th Annual Health Care Conference  (GlobeNewswire)",
+      "sentiment_compound": 0.4939,
+      "sentiment_pos": 0.211,
+      "sentiment_neu": 0.789,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "Feb-24-26 08:06PM",
+      "published_at": "2026-02-24T20:06:00",
+      "headline": "Kiniksa Pharmaceuticals, Ltd. Q4 2025 Earnings Call Summary  (Moby) -8.21%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "04:01PM",
+      "published_at": "2026-02-24T16:01:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "04:01PM",
+      "published_at": "2026-02-24T16:01:00",
+      "headline": "Kiniksa Pharmaceuticals International PLC (KNSA) Q4 2025 Earnings Call Highlights: Record ...  (GuruFocus.com)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "12:49PM",
+      "published_at": "2026-02-24T12:49:00",
+      "headline": "Kiniksa Pharmaceuticals International Q4 Earnings Call Highlights  (MarketBeat)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "09:40AM",
+      "published_at": "2026-02-24T09:40:00",
+      "headline": "Kiniksa Pharmaceuticals International, plc (KNSA) Misses Q4 Earnings Estimates  (Zacks)",
+      "sentiment_compound": -0.2263,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.826,
+      "sentiment_neg": 0.174
+    },
+    {
+      "ticker": "KNSA",
+      "datetime_raw": "07:30AM",
+      "published_at": "2026-02-24T07:30:00",
+      "headline": "Kiniksa Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results and Recent Portfolio Execution  (GlobeNewswire)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "Mar-04-26 04:33PM",
+      "published_at": "2026-03-04T16:33:00",
+      "headline": "Stocks Settle Higher as US Economic Resilience Overshadows Iran Conflict  (Barchart) +6.26% -6.65%",
+      "sentiment_compound": -0.3182,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.839,
+      "sentiment_neg": 0.161
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "02:49PM",
+      "published_at": "2026-03-04T14:49:00",
+      "headline": "NLight Stock Surges After Baird's $95 Price Target  (Benzinga)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "11:19AM",
+      "published_at": "2026-03-04T11:19:00",
+      "headline": "Stocks Rally as US Economic Strength Outweighs Iran War Concerns  (Barchart)",
+      "sentiment_compound": -0.1779,
+      "sentiment_pos": 0.199,
+      "sentiment_neu": 0.559,
+      "sentiment_neg": 0.242
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "09:39AM",
+      "published_at": "2026-03-04T09:39:00",
+      "headline": "Roblox initiated, Target upgraded: Wall Street's top analyst calls  (The Fly)",
+      "sentiment_compound": 0.2023,
+      "sentiment_pos": 0.153,
+      "sentiment_neu": 0.847,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "Mar-03-26 02:50PM",
+      "published_at": "2026-03-03T14:50:00",
+      "headline": "nLIGHT, Tutor Perini, Vertiv, Hubbell, and Vicor Shares Plummet, What You Need To Know  (StockStory) -6.83%",
+      "sentiment_compound": 0.296,
+      "sentiment_pos": 0.128,
+      "sentiment_neu": 0.872,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "02:26PM",
+      "published_at": "2026-03-03T14:26:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "Mar-02-26 02:26PM",
+      "published_at": "2026-03-02T14:26:00",
+      "headline": "NLight (LASR) Stock Hits New Highs: What's Going On?  (Benzinga) +20.47%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "12:35PM",
+      "published_at": "2026-03-02T12:35:00",
+      "headline": "Ondas, AeroVironment, and nLIGHT See Major Stock Moves After Iran Strikes  (24/7 Wall St.)",
+      "sentiment_compound": -0.3612,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.839,
+      "sentiment_neg": 0.161
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "12:20PM",
+      "published_at": "2026-03-02T12:20:00",
+      "headline": "Why Is nLIGHT (LASR) Stock Soaring Today  (StockStory)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "LASR",
+      "datetime_raw": "08:05AM",
+      "published_at": "2026-03-02T08:05:00",
+      "headline": "nLIGHT, Inc. to Showcase High-Energy Laser Weapon Solutions at 2026 Pacific Operational Science & Technology Conference  (Business Wire)",
+      "sentiment_compound": -0.128,
+      "sentiment_pos": 0.09,
+      "sentiment_neu": 0.794,
+      "sentiment_neg": 0.116
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "Mar-06-26 10:53AM",
+      "published_at": "2026-03-06T10:53:00",
+      "headline": "JD's Q4 Earnings Surpass Estimates, Revenues Increase Y/Y  (Zacks)",
+      "sentiment_compound": 0.3182,
+      "sentiment_pos": 0.223,
+      "sentiment_neu": 0.777,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "Mar-04-26 04:00PM",
+      "published_at": "2026-03-04T16:00:00",
+      "headline": "Wall Street Loves FIGSWhy Do Price Targets Predict Pullback?  (MarketBeat)",
+      "sentiment_compound": 0.5719,
+      "sentiment_pos": 0.291,
+      "sentiment_neu": 0.709,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "Mar-03-26 10:00AM",
+      "published_at": "2026-03-03T10:00:00",
+      "headline": "Best Momentum Stock to Buy for March 3rd  (Zacks)",
+      "sentiment_compound": 0.6369,
+      "sentiment_pos": 0.344,
+      "sentiment_neu": 0.656,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "05:08AM",
+      "published_at": "2026-03-03T05:08:00",
+      "headline": "3 Consumer Stocks with Open Questions  (StockStory)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "Feb-28-26 07:27AM",
+      "published_at": "2026-02-28T07:27:00",
+      "headline": "Figs Inc. (FIGS) Soars to 4-Year High as Analyst Turns Bullish  (Insider Monkey)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "03:20AM",
+      "published_at": "2026-02-28T03:20:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "03:20AM",
+      "published_at": "2026-02-28T03:20:00",
+      "headline": "FIGS Q4 Earnings Call Highlights  (MarketBeat)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "Feb-27-26 12:35PM",
+      "published_at": "2026-02-27T12:35:00",
+      "headline": "Why Is Figs (FIGS) Stock Soaring Today  (StockStory) +23.90%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "10:56AM",
+      "published_at": "2026-02-27T10:56:00",
+      "headline": "FIGS Stock Surges After Strong Q4 Results  (Benzinga)",
+      "sentiment_compound": 0.5106,
+      "sentiment_pos": 0.32,
+      "sentiment_neu": 0.68,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "FIGS",
+      "datetime_raw": "09:40AM",
+      "published_at": "2026-02-27T09:40:00",
+      "headline": "Is FIGS (FIGS) Outperforming Other Retail-Wholesale Stocks This Year?  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "Mar-05-26 11:45AM",
+      "published_at": "2026-03-05T11:45:00",
+      "headline": "Crypto Currents: Bitcoin tops $71,000 as ETF inflows return  (TipRanks) +12.63%",
+      "sentiment_compound": 0.5106,
+      "sentiment_pos": 0.248,
+      "sentiment_neu": 0.752,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "Mar-04-26 11:57AM",
+      "published_at": "2026-03-04T11:57:00",
+      "headline": "Applied Digital Prices $2.15 Billion Debt Deal To Build Massive AI Campus  (Benzinga) +45.68%",
+      "sentiment_compound": -0.3612,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.839,
+      "sentiment_neg": 0.161
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "11:17AM",
+      "published_at": "2026-03-04T11:17:00",
+      "headline": "Babcock & Wilcox Rockets On $2.4 Billion AI Data Center Project, Reports Q4 Results  (Benzinga)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "06:35AM",
+      "published_at": "2026-03-04T06:35:00",
+      "headline": "Babcock & Wilcox: Q4 Earnings Snapshot  (Associated Press Finance)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "06:30AM",
+      "published_at": "2026-03-04T06:30:00",
+      "headline": "Babcock & Wilcox Reports Fourth Quarter and Full Year 2025 Results  (Business Wire)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "06:30AM",
+      "published_at": "2026-03-04T06:30:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "06:30AM",
+      "published_at": "2026-03-04T06:30:00",
+      "headline": "Babcock & Wilcox Receives Full Notice to Proceed on $2.4 Billion Power Generation Project for Base Electron to Supply Power to Applied Digital AI Factory Campuses  (Business Wire)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "Feb-26-26 05:07PM",
+      "published_at": "2026-02-26T17:07:00",
+      "headline": "Babcock & Wilcox Sets Fourth Quarter 2025 Conference Call and Webcast for Monday, March 16, 2026 at 5 p.m. ET  (Business Wire)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "Jan-27-26 04:30PM",
+      "published_at": "2026-01-27T16:30:00",
+      "headline": "Babcock & Wilcox Enterprises, Inc. Appoints Dr. Homaira Akbari (Ph.D.) to Board of Directors  (Business Wire)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "BW",
+      "datetime_raw": "Jan-26-26 11:04AM",
+      "published_at": "2026-01-26T11:04:00",
+      "headline": "5 Alternative Energy Stocks Riding the AI Power Crunch  (MarketBeat) +6.56%",
+      "sentiment_compound": 0.2732,
+      "sentiment_pos": 0.189,
+      "sentiment_neu": 0.811,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "Mar-06-26 11:12AM",
+      "published_at": "2026-03-06T11:12:00",
+      "headline": "Costco Q2 Earnings Beat Estimates on Solid Sales and Membership Growth  (Zacks) +5.46%",
+      "sentiment_compound": 0.4939,
+      "sentiment_pos": 0.276,
+      "sentiment_neu": 0.724,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "11:10AM",
+      "published_at": "2026-03-06T11:10:00",
+      "headline": "BJ's Wholesale Q4 Earnings Beat as Membership Strength Drives Growth  (Zacks)",
+      "sentiment_compound": 0.7003,
+      "sentiment_pos": 0.392,
+      "sentiment_neu": 0.608,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "Mar-05-26 10:37AM",
+      "published_at": "2026-03-05T10:37:00",
+      "headline": "Kroger Q4 Earnings Top Estimates, E-Commerce Sales Rise 20%  (Zacks)",
+      "sentiment_compound": 0.2023,
+      "sentiment_pos": 0.167,
+      "sentiment_neu": 0.833,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "Mar-04-26 12:43PM",
+      "published_at": "2026-03-04T12:43:00",
+      "headline": "Newell Brands' 2026 Outlook: Stabilization or More Pain Ahead?  (Zacks)",
+      "sentiment_compound": -0.5563,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 0.715,
+      "sentiment_neg": 0.285
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "10:46AM",
+      "published_at": "2026-03-04T10:46:00",
+      "headline": "B&G Foods Q4 Earnings Meet Estimates, Sales Decrease 2.2% Y/Y  (Zacks)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "09:06AM",
+      "published_at": "2026-03-04T09:06:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "09:06AM",
+      "published_at": "2026-03-04T09:06:00",
+      "headline": "Hershey's Salty Snacks Sales Surge: Is the 28% Growth Durable?  (Zacks)",
+      "sentiment_compound": 0.3818,
+      "sentiment_pos": 0.206,
+      "sentiment_neu": 0.794,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "Feb-27-26 08:57AM",
+      "published_at": "2026-02-27T08:57:00",
+      "headline": "Mamas Creations price target raised to $24 from $20 at Maxim  (TipRanks)",
+      "sentiment_compound": 0.3818,
+      "sentiment_pos": 0.191,
+      "sentiment_neu": 0.809,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "Feb-26-26 12:45PM",
+      "published_at": "2026-02-26T12:45:00",
+      "headline": "Is Mama's Creations, Inc. (MAMA) a Solid Growth Stock? 3 Reasons to Think \"Yes\"  (Zacks)",
+      "sentiment_compound": 0.7003,
+      "sentiment_pos": 0.405,
+      "sentiment_neu": 0.595,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "MAMA",
+      "datetime_raw": "10:33AM",
+      "published_at": "2026-02-26T10:33:00",
+      "headline": "Hormel Foods Q1 Earnings Beat Estimates, Sales Increase Y/Y  (Zacks)",
+      "sentiment_compound": 0.3182,
+      "sentiment_pos": 0.204,
+      "sentiment_neu": 0.796,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Mar-06-26 07:16AM",
+      "published_at": "2026-03-06T07:16:00",
+      "headline": "Unusual Machines Inc (UMAC) Q4 2025 Earnings Report Preview: What To Expect  (GuruFocus.com) +7.80%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Mar-03-26 08:30AM",
+      "published_at": "2026-03-03T08:30:00",
+      "headline": "Unusual Machines to Participate in Two March Investor Conferences  (ACCESSWIRE)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Mar-02-26 04:02PM",
+      "published_at": "2026-03-02T16:02:00",
+      "headline": "Unusual Machines to Announce Fourth Quarter and Full-Year 2025 Financial Results and Provide Corporate Update  (ACCESSWIRE)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Feb-20-26 03:30PM",
+      "published_at": "2026-02-20T15:30:00",
+      "headline": "Safe Pro Group (SPAI) Awarded Subcontract Under $1M US Government Program  (NewMediaWire) -7.05%",
+      "sentiment_compound": 0.6808,
+      "sentiment_pos": 0.337,
+      "sentiment_neu": 0.663,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Feb-19-26 12:51PM",
+      "published_at": "2026-02-19T12:51:00",
+      "headline": "What's Going On With JFB Construction Stock Thursday?  (Benzinga) +7.91%",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "07:03AM",
+      "published_at": "2026-02-19T07:03:00",
+      "headline": "Loading\u2026",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "07:03AM",
+      "published_at": "2026-02-19T07:03:00",
+      "headline": "Eric Trump invests in $1.5B drone manufacturer, construction merger  (Manufacturing Dive)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Feb-18-26 02:53PM",
+      "published_at": "2026-02-18T14:53:00",
+      "headline": "Eric Trump Backs $1.5B Xtend Deal as JFB Shares Drop 43%  (GuruFocus.com) +10.38%",
+      "sentiment_compound": -0.0258,
+      "sentiment_pos": 0.142,
+      "sentiment_neu": 0.645,
+      "sentiment_neg": 0.213
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "Feb-17-26 10:51AM",
+      "published_at": "2026-02-17T10:51:00",
+      "headline": "Eric Trump invests in Israeli drone maker XTEND's merger with Florida construction firm  (Reuters)",
+      "sentiment_compound": 0.0,
+      "sentiment_pos": 0.0,
+      "sentiment_neu": 1.0,
+      "sentiment_neg": 0.0
+    },
+    {
+      "ticker": "UMAC",
+      "datetime_raw": "10:24AM",
+      "published_at": "2026-02-17T10:24:00",
+      "headline": "Eric Trump Is Backing An AI Defense Robotics Firm Headed For Nasdaq - And Wall Street Should Pay Attention  (Benzinga)",
+      "sentiment_compound": 0.0516,
+      "sentiment_pos": 0.13,
+      "sentiment_neu": 0.8,
+      "sentiment_neg": 0.07
+    }
+  ],
+  "skipped_tickers": {}
+}
