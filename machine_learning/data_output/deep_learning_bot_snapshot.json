@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-03-07T06:47:16+00:00",
+    "generated_at_utc": "2026-03-09T19:23:18+00:00",
     "symbol": "AAPL",
     "source": "yfinance",
     "model_type": "sklearn_mlp_regressor"
@@ -14,26 +14,26 @@
     "qty": 1.0
   },
   "metrics": {
-    "train_r2": 0.8701237569523883,
-    "test_r2": 0.11912752615408417,
+    "train_r2": 0.8798559859846699,
+    "test_r2": 0.16356513655541172,
     "train_samples": 360,
-    "test_samples": 121
+    "test_samples": 120
   },
   "signal": {
     "action": "sell",
-    "current_price": 257.4599914550781,
-    "predicted_next_close": 256.25438721269495,
-    "expected_return_pct": -0.46826857857389825,
+    "current_price": 259.2699890136719,
+    "predicted_next_close": 256.6565946716564,
+    "expected_return_pct": -1.0079818153876823,
     "threshold_pct": 0.2
   },
   "alpaca_order": {
     "submitted": true,
     "result": {
-      "id": "ae9b465c-b8b7-4f99-94b2-8e1f459f6648",
-      "client_order_id": "3793aa95-eafe-4d95-9e85-bd5452ea58d5",
-      "created_at": "2026-03-07T06:47:16.902164805Z",
-      "updated_at": "2026-03-07T06:47:16.903190705Z",
-      "submitted_at": "2026-03-07T06:47:16.902164805Z",
+      "id": "4c13b35b-98de-4378-80b7-907f4dd5c72d",
+      "client_order_id": "6867a549-0507-4331-a6d6-f68ae0699a75",
+      "created_at": "2026-03-09T19:23:18.521095388Z",
+      "updated_at": "2026-03-09T19:23:18.525792398Z",
+      "submitted_at": "2026-03-09T19:23:18.521095388Z",
       "filled_at": null,
       "expired_at": null,
       "canceled_at": null,
@@ -56,7 +56,7 @@
       "time_in_force": "gtc",
       "limit_price": null,
       "stop_price": null,
-      "status": "accepted",
+      "status": "pending_new",
       "extended_hours": false,
       "legs": null,
       "trail_percent": null,
